@@ -1,6 +1,6 @@
 # For Claude on the second (weaker) laptop
 
-This folder is complete: scripts, voices, moods and models. Read this file, then `SKILL.md`. `NEW_CHAT_PROMPT.md` holds the user's rules (section 3 always applies); its speed and install sections are older than this file.
+This folder is complete: scripts, voices, moods and models. Read this file, then `SKILL.md`. Then read every file in `claude_memory/` (what the user liked, rejected and taught) and save those facts in your own memory. If that folder or the voices and models are missing, this is only the GitHub copy: ask the user for the full package made by `scripts/make_package.py`. `NEW_CHAT_PROMPT.md` holds the user's rules (section 3 always applies); its speed and install sections are older than this file.
 
 1. Copy the whole folder to an SSD (a short path without spaces, for example `D:\claude_khmer_dub`). Do not copy `.venv` folders from the main computer.
 2. The user needs Python 3.11 and ffmpeg on PATH, and an NVIDIA driver. Tell the user before starting: about 6 GB will be downloaded.
