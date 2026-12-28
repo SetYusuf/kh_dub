@@ -1,0 +1,226 @@
+{
+ "normal": {
+  "clips": [
+   {
+    "id": "normal_1",
+    "p": "locked_voices/anime/try/male_grandpa/normal_1.wav",
+    "text": "ស្អែកព្រលឹម យើងចេញដំណើរជាមួយគ្នា។ ឯងត្រៀមខ្លួនរួចហើយឬនៅ?",
+    "hz": 106.87
+   },
+   {
+    "id": "normal_6",
+    "p": "locked_voices/anime/try/male_grandpa/normal_6.wav",
+    "text": "ស្អែកព្រលឹម យើងចេញដំណើរជាមួយគ្នា។ ឯងត្រៀមខ្លួនរួចហើយឬនៅ?",
+    "hz": 99.19
+   }
+  ]
+ },
+ "happy": {
+  "clips": [
+   {
+    "id": "happy_6",
+    "p": "locked_voices/anime/try/male_grandpa/happy_6.wav",
+    "text": "ពិតមែនហ៎? អស្ចារ្យណាស់! យើងឈ្នះហើយ!",
+    "hz": 120.83
+   },
+   {
+    "id": "happy_3",
+    "p": "locked_voices/anime/try/male_grandpa/happy_3.wav",
+    "text": "ពិតមែនហ៎? អស្ចារ្យណាស់! យើងឈ្នះហើយ!",
+    "hz": 151.5
+   }
+  ]
+ },
+ "after_laughing": {
+  "clips": [
+   {
+    "id": "after_laughing_5",
+    "p": "locked_voices/anime/try/male_grandpa/after_laughing_5.wav",
+    "text": "ឯងនេះកំប្លែងមែន! ខ្ញុំសើចរហូតឈឺពោះហើយ!",
+    "hz": 123.83
+   },
+   {
+    "id": "after_laughing_4",
+    "p": "locked_voices/anime/try/male_grandpa/after_laughing_4.wav",
+    "text": "ឯងនេះកំប្លែងមែន! ខ្ញុំសើចរហូតឈឺពោះហើយ!",
+    "hz": 163.25
+   }
+  ]
+ },
+ "warm": {
+  "clips": [
+   {
+    "id": "warm_1",
+    "p": "locked_voices/anime/try/male_grandpa/warm_1.wav",
+    "text": "កុំបារម្ភអី ខ្ញុំនៅទីនេះ ខ្ញុំនឹងការពារឯង។",
+    "hz": 115.07
+   },
+   {
+    "id": "warm_7",
+    "p": "locked_voices/anime/try/male_grandpa/warm_7.wav",
+    "text": "កុំបារម្ភអី ខ្ញុំនៅទីនេះ ខ្ញុំនឹងការពារឯង។",
+    "hz": 93.47
+   }
+  ]
+ },
+ "sad": {
+  "clips": [
+   {
+    "id": "sad_5",
+    "p": "locked_voices/anime/try/male_grandpa/sad_5.wav",
+    "text": "ខ្ញុំខំអស់ពីចិត្តហើយ តែនៅតែជួយគាត់មិនបាន។",
+    "hz": 92.19
+   },
+   {
+    "id": "sad_1",
+    "p": "locked_voices/anime/try/male_grandpa/sad_1.wav",
+    "text": "ខ្ញុំខំអស់ពីចិត្តហើយ តែនៅតែជួយគាត់មិនបាន។",
+    "hz": 106.92
+   }
+  ]
+ },
+ "after_crying": {
+  "clips": [
+   {
+    "id": "after_crying_3",
+    "p": "locked_voices/anime/try/male_grandpa/after_crying_3.wav",
+    "text": "គាត់ទៅចោលខ្ញុំហើយ។ ខ្ញុំមិនដឹងថាត្រូវធ្វើម៉េចទៀតទេ។",
+    "hz": 130.98
+   },
+   {
+    "id": "after_crying_7",
+    "p": "locked_voices/anime/try/male_grandpa/after_crying_7.wav",
+    "text": "គាត់ទៅចោលខ្ញុំហើយ។ ខ្ញុំមិនដឹងថាត្រូវធ្វើម៉េចទៀតទេ។",
+    "hz": 107.0
+   }
+  ]
+ },
+ "worried": {
+  "clips": [
+   {
+    "id": "worried_4",
+    "p": "locked_voices/anime/try/male_grandpa/worried_4.wav",
+    "text": "គាត់ទៅយូរហើយ ម៉េចមិនទាន់ត្រឡប់មកវិញទៀត?",
+    "hz": 114.93
+   },
+   {
+    "id": "worried_2",
+    "p": "locked_voices/anime/try/male_grandpa/worried_2.wav",
+    "text": "គាត់ទៅយូរហើយ ម៉េចមិនទាន់ត្រឡប់មកវិញទៀត?",
+    "hz": 117.51
+   }
+  ]
+ },
+ "afraid": {
+  "clips": [
+   {
+    "id": "afraid_6",
+    "p": "locked_voices/anime/try/male_grandpa/afraid_6.wav",
+    "text": "កុំចូលមក! មានអ្វីមួយនៅក្នុងទីងងឹតនោះ!",
+    "hz": 141.62
+   },
+   {
+    "id": "afraid_1",
+    "p": "locked_voices/anime/try/male_grandpa/afraid_1.wav",
+    "text": "កុំចូលមក! មានអ្វីមួយនៅក្នុងទីងងឹតនោះ!",
+    "hz": 151.99
+   }
+  ]
+ },
+ "shocked": {
+  "clips": [
+   {
+    "id": "shocked_0",
+    "p": "locked_voices/anime/try/male_grandpa/shocked_0.wav",
+    "text": "ម៉េចអ៊ីចឹង? មិនអាចទៅរួចទេ! ឯងនៅរស់ទេហ៎?",
+    "hz": 127.22
+   },
+   {
+    "id": "shocked_2",
+    "p": "locked_voices/anime/try/male_grandpa/shocked_2.wav",
+    "text": "ម៉េចអ៊ីចឹង? មិនអាចទៅរួចទេ! ឯងនៅរស់ទេហ៎?",
+    "hz": 115.97
+   }
+  ]
+ },
+ "begging": {
+  "clips": [
+   {
+    "id": "begging_0",
+    "p": "locked_voices/anime/try/male_grandpa/begging_0.wav",
+    "text": "ខ្ញុំសូមអង្វរ! កុំធ្វើបាបគាត់ គាត់មិនដឹងរឿងអីទេ!",
+    "hz": 119.5
+   },
+   {
+    "id": "begging_4",
+    "p": "locked_voices/anime/try/male_grandpa/begging_4.wav",
+    "text": "ខ្ញុំសូមអង្វរ! កុំធ្វើបាបគាត់ គាត់មិនដឹងរឿងអីទេ!",
+    "hz": 112.67
+   }
+  ]
+ },
+ "angry": {
+  "clips": [
+   {
+    "id": "angry_4",
+    "p": "locked_voices/anime/try/male_grandpa/angry_4.wav",
+    "text": "ឈប់និយាយទៅ! ខ្ញុំធុញនឹងស្ដាប់ហើយ!",
+    "hz": 112.84
+   },
+   {
+    "id": "angry_2",
+    "p": "locked_voices/anime/try/male_grandpa/angry_2.wav",
+    "text": "ឈប់និយាយទៅ! ខ្ញុំធុញនឹងស្ដាប់ហើយ!",
+    "hz": 141.7
+   }
+  ]
+ },
+ "mad": {
+  "clips": [
+   {
+    "id": "mad_0",
+    "p": "locked_voices/anime/try/male_grandpa/mad_0.wav",
+    "text": "ឯងហ៊ានក្បត់ខ្ញុំ! ថ្ងៃនេះ ខ្ញុំមិនលើកលែងឲ្យឯងទេ!",
+    "hz": 166.28
+   },
+   {
+    "id": "mad_6",
+    "p": "locked_voices/anime/try/male_grandpa/mad_6.wav",
+    "text": "ឯងហ៊ានក្បត់ខ្ញុំ! ថ្ងៃនេះ ខ្ញុំមិនលើកលែងឲ្យឯងទេ!",
+    "hz": 138.27
+   }
+  ]
+ },
+ "cold": {
+  "clips": [
+   {
+    "id": "cold_6",
+    "p": "locked_voices/anime/try/male_grandpa/cold_6.wav",
+    "text": "ឯងគិតថា ឯងឈ្នះខ្ញុំបានឬ? ចាំមើលទៅ។",
+    "hz": 123.58
+   },
+   {
+    "id": "cold_4",
+    "p": "locked_voices/anime/try/male_grandpa/cold_4.wav",
+    "text": "ឯងគិតថា ឯងឈ្នះខ្ញុំបានឬ? ចាំមើលទៅ។",
+    "hz": 110.94
+   }
+  ]
+ },
+ "whispering": {
+  "clips": [
+   {
+    "id": "whispering_5",
+    "p": "locked_voices/anime/try/male_grandpa/whispering_5.wav",
+    "text": "ស្ងាត់សិន កុំមាត់។ ពួកវានៅខាងក្រៅ។",
+    "hz": 107.09
+   },
+   {
+    "id": "whispering_0",
+    "p": "locked_voices/anime/try/male_grandpa/whispering_0.wav",
+    "text": "ស្ងាត់សិន កុំមាត់។ ពួកវានៅខាងក្រៅ។",
+    "hz": 100.22
+   }
+  ]
+ }
+}

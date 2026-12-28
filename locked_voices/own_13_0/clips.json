@@ -1,0 +1,162 @@
+{
+ "angry_shouting": {
+  "clips": [
+   {
+    "id": "angry_shouting_4",
+    "p": "locked_voices/own_13_0/try/angry_shouting_4.wav",
+    "text": "ចេញពីផ្ទះអញភ្លាម! កុំឲ្យអញឃើញមុខឯងទៀត!",
+    "hz": 156.79
+   },
+   {
+    "id": "angry_shouting_0",
+    "p": "locked_voices/own_13_0/try/angry_shouting_0.wav",
+    "text": "ចេញពីផ្ទះអញភ្លាម! កុំឲ្យអញឃើញមុខឯងទៀត!",
+    "hz": 138.67
+   }
+  ]
+ },
+ "worried": {
+  "clips": [
+   {
+    "id": "worried_2",
+    "p": "locked_voices/own_13_0/try/worried_2.wav",
+    "text": "ម៉ោងប៉ុន្មានហើយ? ម៉េចគាត់នៅមិនទាន់មកទៀត?",
+    "hz": 123.19
+   },
+   {
+    "id": "worried_3",
+    "p": "locked_voices/own_13_0/try/worried_3.wav",
+    "text": "ម៉ោងប៉ុន្មានហើយ? ម៉េចគាត់នៅមិនទាន់មកទៀត?",
+    "hz": 119.28
+   }
+  ]
+ },
+ "normal_talk": {
+  "clips": [
+   {
+    "id": "normal_talk_3",
+    "p": "locked_voices/own_13_0/try/normal_talk_3.wav",
+    "text": "ម៉េចហើយបងប្រុស? ស្អែកទំនេរអត់? ទៅញ៉ាំកាហ្វេគ្នា។",
+    "hz": 114.51
+   },
+   {
+    "id": "normal_talk_0",
+    "p": "locked_voices/own_13_0/try/normal_talk_0.wav",
+    "text": "ម៉េចហើយបងប្រុស? ស្អែកទំនេរអត់? ទៅញ៉ាំកាហ្វេគ្នា។",
+    "hz": 114.64
+   }
+  ]
+ },
+ "annoyed": {
+  "clips": [
+   {
+    "id": "annoyed_1",
+    "p": "locked_voices/own_13_0/try/annoyed_1.wav",
+    "text": "ឈប់និយាយទៅ! ខ្ញុំធុញស្តាប់ណាស់ហើយ!",
+    "hz": 126.02
+   },
+   {
+    "id": "annoyed_2",
+    "p": "locked_voices/own_13_0/try/annoyed_2.wav",
+    "text": "ឈប់និយាយទៅ! ខ្ញុំធុញស្តាប់ណាស់ហើយ!",
+    "hz": 111.83
+   }
+  ]
+ },
+ "shocked": {
+  "clips": [
+   {
+    "id": "shocked_0",
+    "p": "locked_voices/own_13_0/try/shocked_0.wav",
+    "text": "ម៉េចអ៊ីចឹង? អ្នកណាធ្វើ? មិនគួរឲ្យជឿសោះ!",
+    "hz": 136.78
+   },
+   {
+    "id": "shocked_6",
+    "p": "locked_voices/own_13_0/try/shocked_6.wav",
+    "text": "ម៉េចអ៊ីចឹង? អ្នកណាធ្វើ? មិនគួរឲ្យជឿសោះ!",
+    "hz": 118.8
+   }
+  ]
+ },
+ "happy": {
+  "clips": [
+   {
+    "id": "happy_0",
+    "p": "locked_voices/own_13_0/try/happy_0.wav",
+    "text": "ពិតមែនហ៎? អស្ចារ្យណាស់! ខ្ញុំធ្វើបានហើយ!",
+    "hz": 136.21
+   },
+   {
+    "id": "happy_2",
+    "p": "locked_voices/own_13_0/try/happy_2.wav",
+    "text": "ពិតមែនហ៎? អស្ចារ្យណាស់! ខ្ញុំធ្វើបានហើយ!",
+    "hz": 111.42
+   }
+  ]
+ },
+ "loving": {
+  "clips": [
+   {
+    "id": "loving_3",
+    "p": "locked_voices/own_13_0/try/loving_3.wav",
+    "text": "កុំបារម្ភអី ខ្ញុំនៅទីនេះ ខ្ញុំជួយឯងជានិច្ច។",
+    "hz": 110.17
+   },
+   {
+    "id": "loving_1",
+    "p": "locked_voices/own_13_0/try/loving_1.wav",
+    "text": "កុំបារម្ភអី ខ្ញុំនៅទីនេះ ខ្ញុំជួយឯងជានិច្ច។",
+    "hz": 105.37
+   }
+  ]
+ },
+ "laughing": {
+  "clips": [
+   {
+    "id": "laughing_6",
+    "p": "locked_voices/own_13_0/try/laughing_6.wav",
+    "text": "ហាហាហា! ឯងឆ្កួតមែនទែន! មើលវាទៅ!",
+    "hz": 166.67
+   },
+   {
+    "id": "laughing_3",
+    "p": "locked_voices/own_13_0/try/laughing_3.wav",
+    "text": "ហាហាហា! ឯងឆ្កួតមែនទែន! មើលវាទៅ!",
+    "hz": 138.12
+   }
+  ]
+ },
+ "sad": {
+  "clips": [
+   {
+    "id": "sad_3",
+    "p": "locked_voices/own_13_0/try/sad_3.wav",
+    "text": "ខ្ញុំ... ខ្ញុំមិនបានជួយគាត់ទេ... វាជាកំហុសរបស់ខ្ញុំ។",
+    "hz": 109.51
+   },
+   {
+    "id": "sad_6",
+    "p": "locked_voices/own_13_0/try/sad_6.wav",
+    "text": "ខ្ញុំ... ខ្ញុំមិនបានជួយគាត់ទេ... វាជាកំហុសរបស់ខ្ញុំ។",
+    "hz": 94.95
+   }
+  ]
+ },
+ "scared_for_his_life": {
+  "clips": [
+   {
+    "id": "scared_for_his_life_6",
+    "p": "locked_voices/own_13_0/try/scared_for_his_life_6.wav",
+    "text": "រត់! រត់ទៅ! វាមកហើយ! ជួយផង!",
+    "hz": 135.34
+   },
+   {
+    "id": "scared_for_his_life_4",
+    "p": "locked_voices/own_13_0/try/scared_for_his_life_4.wav",
+    "text": "រត់! រត់ទៅ! វាមកហើយ! ជួយផង!",
+    "hz": 136.57
+   }
+  ]
+ }
+}

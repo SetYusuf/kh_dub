@@ -1,0 +1,98 @@
+{
+ "normal_talk": {
+  "clips": [
+   {
+    "id": "normal_talk_1",
+    "p": "locked_voices/own_16_0/try/normal_talk_1.wav",
+    "text": "ម៉េចហើយបងប្រុស? ស្អែកទំនេរអត់? ទៅញ៉ាំកាហ្វេគ្នា។",
+    "hz": 137.51
+   },
+   {
+    "id": "normal_talk_3",
+    "p": "locked_voices/own_16_0/try/normal_talk_3.wav",
+    "text": "ម៉េចហើយបងប្រុស? ស្អែកទំនេរអត់? ទៅញ៉ាំកាហ្វេគ្នា។",
+    "hz": 136.62
+   }
+  ]
+ },
+ "worried": {
+  "clips": [
+   {
+    "id": "worried_0",
+    "p": "locked_voices/own_16_0/try/worried_0.wav",
+    "text": "ម៉ោងប៉ុន្មានហើយ? ម៉េចគាត់នៅមិនទាន់មកទៀត?",
+    "hz": 126.62
+   },
+   {
+    "id": "worried_3",
+    "p": "locked_voices/own_16_0/try/worried_3.wav",
+    "text": "ម៉ោងប៉ុន្មានហើយ? ម៉េចគាត់នៅមិនទាន់មកទៀត?",
+    "hz": 143.9
+   }
+  ]
+ },
+ "angry_shouting": {
+  "clips": [
+   {
+    "id": "angry_shouting_3",
+    "p": "locked_voices/own_16_0/try/angry_shouting_3.wav",
+    "text": "ចេញពីផ្ទះអញភ្លាម! កុំឲ្យអញឃើញមុខឯងទៀត!",
+    "hz": 180.06
+   },
+   {
+    "id": "angry_shouting_2",
+    "p": "locked_voices/own_16_0/try/angry_shouting_2.wav",
+    "text": "ចេញពីផ្ទះអញភ្លាម! កុំឲ្យអញឃើញមុខឯងទៀត!",
+    "hz": 179.87
+   }
+  ]
+ },
+ "sad": {
+  "clips": [
+   {
+    "id": "sad_0",
+    "p": "locked_voices/own_16_0/try/sad_0.wav",
+    "text": "ខ្ញុំ... ខ្ញុំមិនបានជួយគាត់ទេ... វាជាកំហុសរបស់ខ្ញុំ។",
+    "hz": 145.44
+   },
+   {
+    "id": "sad_3",
+    "p": "locked_voices/own_16_0/try/sad_3.wav",
+    "text": "ខ្ញុំ... ខ្ញុំមិនបានជួយគាត់ទេ... វាជាកំហុសរបស់ខ្ញុំ។",
+    "hz": 144.4
+   }
+  ]
+ },
+ "scared_for_his_life": {
+  "clips": [
+   {
+    "id": "scared_for_his_life_1",
+    "p": "locked_voices/own_16_0/try/scared_for_his_life_1.wav",
+    "text": "រត់! រត់ទៅ! វាមកហើយ! ជួយផង!",
+    "hz": 228.44
+   },
+   {
+    "id": "scared_for_his_life_7",
+    "p": "locked_voices/own_16_0/try/scared_for_his_life_7.wav",
+    "text": "រត់! រត់ទៅ! វាមកហើយ! ជួយផង!",
+    "hz": 165.3
+   }
+  ]
+ },
+ "calling_out": {
+  "clips": [
+   {
+    "id": "calling_out_0",
+    "p": "locked_voices/own_16_0/try/calling_out_0.wav",
+    "text": "អូន! អូននៅឯណា? អូនអើយ!",
+    "hz": 204.26
+   },
+   {
+    "id": "calling_out_5",
+    "p": "locked_voices/own_16_0/try/calling_out_5.wav",
+    "text": "អូន! អូននៅឯណា? អូនអើយ!",
+    "hz": 187.05
+   }
+  ]
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "angry_shouting": {
+  "clips": [
+   {
+    "id": "angry_shouting_3",
+    "p": "locked_voices/own_17_0/try/angry_shouting_3.wav",
+    "text": "ចេញពីផ្ទះអញភ្លាម! កុំឲ្យអញឃើញមុខឯងទៀត!",
+    "hz": 155.46
+   },
+   {
+    "id": "angry_shouting_1",
+    "p": "locked_voices/own_17_0/try/angry_shouting_1.wav",
+    "text": "ចេញពីផ្ទះអញភ្លាម! កុំឲ្យអញឃើញមុខឯងទៀត!",
+    "hz": 189.98
+   }
+  ]
+ },
+ "worried": {
+  "clips": [
+   {
+    "id": "worried_0",
+    "p": "locked_voices/own_17_0/try/worried_0.wav",
+    "text": "ម៉ោងប៉ុន្មានហើយ? ម៉េចគាត់នៅមិនទាន់មកទៀត?",
+    "hz": 136.47
+   },
+   {
+    "id": "worried_3",
+    "p": "locked_voices/own_17_0/try/worried_3.wav",
+    "text": "ម៉ោងប៉ុន្មានហើយ? ម៉េចគាត់នៅមិនទាន់មកទៀត?",
+    "hz": 140.96
+   }
+  ]
+ },
+ "normal_talk": {
+  "clips": [
+   {
+    "id": "normal_talk_3",
+    "p": "locked_voices/own_17_0/try/normal_talk_3.wav",
+    "text": "ម៉េចហើយបងប្រុស? ស្អែកទំនេរអត់? ទៅញ៉ាំកាហ្វេគ្នា។",
+    "hz": 140.11
+   },
+   {
+    "id": "normal_talk_1",
+    "p": "locked_voices/own_17_0/try/normal_talk_1.wav",
+    "text": "ម៉េចហើយបងប្រុស? ស្អែកទំនេរអត់? ទៅញ៉ាំកាហ្វេគ្នា។",
+    "hz": 162.45
+   }
+  ]
+ },
+ "annoyed": {
+  "clips": [
+   {
+    "id": "annoyed_0",
+    "p": "locked_voices/own_17_0/try/annoyed_0.wav",
+    "text": "ឈប់និយាយទៅ! ខ្ញុំធុញស្តាប់ណាស់ហើយ!",
+    "hz": 140.26
+   },
+   {
+    "id": "annoyed_1",
+    "p": "locked_voices/own_17_0/try/annoyed_1.wav",
+    "text": "ឈប់និយាយទៅ! ខ្ញុំធុញស្តាប់ណាស់ហើយ!",
+    "hz": 114.91
+   }
+  ]
+ },
+ "shocked": {
+  "clips": [
+   {
+    "id": "shocked_4",
+    "p": "locked_voices/own_17_0/try/shocked_4.wav",
+    "text": "ម៉េចអ៊ីចឹង? អ្នកណាធ្វើ? មិនគួរឲ្យជឿសោះ!",
+    "hz": 154.66
+   },
+   {
+    "id": "shocked_0",
+    "p": "locked_voices/own_17_0/try/shocked_0.wav",
+    "text": "ម៉េចអ៊ីចឹង? អ្នកណាធ្វើ? មិនគួរឲ្យជឿសោះ!",
+    "hz": 160.67
+   }
+  ]
+ },
+ "happy": {
+  "clips": [
+   {
+    "id": "happy_3",
+    "p": "locked_voices/own_17_0/try/happy_3.wav",
+    "text": "ពិតមែនហ៎? អស្ចារ្យណាស់! ខ្ញុំធ្វើបានហើយ!",
+    "hz": 137.11
+   },
+   {
+    "id": "happy_4",
+    "p": "locked_voices/own_17_0/try/happy_4.wav",
+    "text": "ពិតមែនហ៎? អស្ចារ្យណាស់! ខ្ញុំធ្វើបានហើយ!",
+    "hz": 170.7
+   }
+  ]
+ },
+ "loving": {
+  "clips": [
+   {
+    "id": "loving_4",
+    "p": "locked_voices/own_17_0/try/loving_4.wav",
+    "text": "កុំបារម្ភអី ខ្ញុំនៅទីនេះ ខ្ញុំជួយឯងជានិច្ច។",
+    "hz": 125.85
+   },
+   {
+    "id": "loving_1",
+    "p": "locked_voices/own_17_0/try/loving_1.wav",
+    "text": "កុំបារម្ភអី ខ្ញុំនៅទីនេះ ខ្ញុំជួយឯងជានិច្ច។",
+    "hz": 143.57
+   }
+  ]
+ },
+ "laughing": {
+  "clips": [
+   {
+    "id": "laughing_5",
+    "p": "locked_voices/own_17_0/try/laughing_5.wav",
+    "text": "ហាហាហា! ឯងឆ្កួតមែនទែន! មើលវាទៅ!",
+    "hz": 188.93
+   },
+   {
+    "id": "laughing_6",
+    "p": "locked_voices/own_17_0/try/laughing_6.wav",
+    "text": "ហាហាហា! ឯងឆ្កួតមែនទែន! មើលវាទៅ!",
+    "hz": 118.1
+   }
+  ]
+ },
+ "sad": {
+  "clips": [
+   {
+    "id": "sad_3",
+    "p": "locked_voices/own_17_0/try/sad_3.wav",
+    "text": "ខ្ញុំ... ខ្ញុំមិនបានជួយគាត់ទេ... វាជាកំហុសរបស់ខ្ញុំ។",
+    "hz": 130.18
+   },
+   {
+    "id": "sad_0",
+    "p": "locked_voices/own_17_0/try/sad_0.wav",
+    "text": "ខ្ញុំ... ខ្ញុំមិនបានជួយគាត់ទេ... វាជាកំហុសរបស់ខ្ញុំ។",
+    "hz": 130.14
+   }
+  ]
+ },
+ "scared_for_his_life": {
+  "clips": [
+   {
+    "id": "scared_for_his_life_0",
+    "p": "locked_voices/own_17_0/try/scared_for_his_life_0.wav",
+    "text": "រត់! រត់ទៅ! វាមកហើយ! ជួយផង!",
+    "hz": 229.12
+   },
+   {
+    "id": "scared_for_his_life_7",
+    "p": "locked_voices/own_17_0/try/scared_for_his_life_7.wav",
+    "text": "រត់! រត់ទៅ! វាមកហើយ! ជួយផង!",
+    "hz": 169.69
+   }
+  ]
+ },
+ "calling_out": {
+  "clips": [
+   {
+    "id": "calling_out_5",
+    "p": "locked_voices/own_17_0/try/calling_out_5.wav",
+    "text": "អូន! អូននៅឯណា? អូនអើយ!",
+    "hz": 147
+   },
+   {
+    "id": "calling_out_2",
+    "p": "locked_voices/own_17_0/try/calling_out_2.wav",
+    "text": "អូន! អូននៅឯណា? អូនអើយ!",
+    "hz": 156
+   }
+  ]
+ }
+}

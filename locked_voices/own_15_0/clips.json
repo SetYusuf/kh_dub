@@ -1,0 +1,82 @@
+{
+ "normal_talk": {
+  "clips": [
+   {
+    "id": "normal_talk_4",
+    "p": "locked_voices/own_15_0/try/normal_talk_4.wav",
+    "text": "ម៉េចហើយបងប្រុស? ស្អែកទំនេរអត់? ទៅញ៉ាំកាហ្វេគ្នា។",
+    "hz": 126.64
+   },
+   {
+    "id": "normal_talk_0",
+    "p": "locked_voices/own_15_0/try/normal_talk_0.wav",
+    "text": "ម៉េចហើយបងប្រុស? ស្អែកទំនេរអត់? ទៅញ៉ាំកាហ្វេគ្នា។",
+    "hz": 101.26
+   }
+  ]
+ },
+ "worried": {
+  "clips": [
+   {
+    "id": "worried_1",
+    "p": "locked_voices/own_15_0/try/worried_1.wav",
+    "text": "ម៉ោងប៉ុន្មានហើយ? ម៉េចគាត់នៅមិនទាន់មកទៀត?",
+    "hz": 130.81
+   },
+   {
+    "id": "worried_2",
+    "p": "locked_voices/own_15_0/try/worried_2.wav",
+    "text": "ម៉ោងប៉ុន្មានហើយ? ម៉េចគាត់នៅមិនទាន់មកទៀត?",
+    "hz": 105.6
+   }
+  ]
+ },
+ "angry_shouting": {
+  "clips": [
+   {
+    "id": "angry_shouting_0",
+    "p": "locked_voices/own_15_0/try/angry_shouting_0.wav",
+    "text": "ចេញពីផ្ទះអញភ្លាម! កុំឲ្យអញឃើញមុខឯងទៀត!",
+    "hz": 167.7
+   },
+   {
+    "id": "angry_shouting_3",
+    "p": "locked_voices/own_15_0/try/angry_shouting_3.wav",
+    "text": "ចេញពីផ្ទះអញភ្លាម! កុំឲ្យអញឃើញមុខឯងទៀត!",
+    "hz": 123.78
+   }
+  ]
+ },
+ "sad": {
+  "clips": [
+   {
+    "id": "sad_1",
+    "p": "locked_voices/own_15_0/try/sad_1.wav",
+    "text": "ខ្ញុំ... ខ្ញុំមិនបានជួយគាត់ទេ... វាជាកំហុសរបស់ខ្ញុំ។",
+    "hz": 113.22
+   },
+   {
+    "id": "sad_4",
+    "p": "locked_voices/own_15_0/try/sad_4.wav",
+    "text": "ខ្ញុំ... ខ្ញុំមិនបានជួយគាត់ទេ... វាជាកំហុសរបស់ខ្ញុំ។",
+    "hz": 121.86
+   }
+  ]
+ },
+ "scared_for_his_life": {
+  "clips": [
+   {
+    "id": "scared_for_his_life_1",
+    "p": "locked_voices/own_15_0/try/scared_for_his_life_1.wav",
+    "text": "រត់! រត់ទៅ! វាមកហើយ! ជួយផង!",
+    "hz": 148.85
+   },
+   {
+    "id": "scared_for_his_life_7",
+    "p": "locked_voices/own_15_0/try/scared_for_his_life_7.wav",
+    "text": "រត់! រត់ទៅ! វាមកហើយ! ជួយផង!",
+    "hz": 162.65
+   }
+  ]
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "normal": {
+  "clips": [
+   {
+    "id": "normal_2",
+    "p": "locked_voices/anime/try/kid2/normal_2.wav",
+    "text": "ថ្ងៃនេះ ខ្ញុំទៅលេងនៅមាត់ទឹកជាមួយបង។ បងទៅទេ?",
+    "hz": 358.87
+   },
+   {
+    "id": "normal_0",
+    "p": "locked_voices/anime/try/kid2/normal_0.wav",
+    "text": "ថ្ងៃនេះ ខ្ញុំទៅលេងនៅមាត់ទឹកជាមួយបង។ បងទៅទេ?",
+    "hz": 351.38
+   }
+  ]
+ },
+ "happy": {
+  "clips": [
+   {
+    "id": "happy_3",
+    "p": "locked_voices/anime/try/kid2/happy_3.wav",
+    "text": "ពិតមែនហ៎? អស្ចារ្យណាស់! យើងឈ្នះហើយ!",
+    "hz": 386.49
+   },
+   {
+    "id": "happy_0",
+    "p": "locked_voices/anime/try/kid2/happy_0.wav",
+    "text": "ពិតមែនហ៎? អស្ចារ្យណាស់! យើងឈ្នះហើយ!",
+    "hz": 426.19
+   }
+  ]
+ },
+ "after_laughing": {
+  "clips": [
+   {
+    "id": "after_laughing_3",
+    "p": "locked_voices/anime/try/kid2/after_laughing_3.wav",
+    "text": "ឯងនេះកំប្លែងមែន! ខ្ញុំសើចរហូតឈឺពោះហើយ!",
+    "hz": 345.24
+   },
+   {
+    "id": "after_laughing_6",
+    "p": "locked_voices/anime/try/kid2/after_laughing_6.wav",
+    "text": "ឯងនេះកំប្លែងមែន! ខ្ញុំសើចរហូតឈឺពោះហើយ!",
+    "hz": 482.4
+   }
+  ]
+ },
+ "warm": {
+  "clips": [
+   {
+    "id": "warm_0",
+    "p": "locked_voices/anime/try/kid2/warm_0.wav",
+    "text": "កុំបារម្ភអី ខ្ញុំនៅជាមួយបង។",
+    "hz": 304.56
+   },
+   {
+    "id": "warm_7",
+    "p": "locked_voices/anime/try/kid2/warm_7.wav",
+    "text": "កុំបារម្ភអី ខ្ញុំនៅជាមួយបង។",
+    "hz": 357.2
+   }
+  ]
+ },
+ "sad": {
+  "clips": [
+   {
+    "id": "sad_7",
+    "p": "locked_voices/anime/try/kid2/sad_7.wav",
+    "text": "ខ្ញុំខំអស់ពីចិត្តហើយ តែនៅតែជួយគាត់មិនបាន។",
+    "hz": 362.3
+   },
+   {
+    "id": "sad_3",
+    "p": "locked_voices/anime/try/kid2/sad_3.wav",
+    "text": "ខ្ញុំខំអស់ពីចិត្តហើយ តែនៅតែជួយគាត់មិនបាន។",
+    "hz": 319.67
+   }
+  ]
+ },
+ "after_crying": {
+  "clips": [
+   {
+    "id": "after_crying_0",
+    "p": "locked_voices/anime/try/kid2/after_crying_0.wav",
+    "text": "គាត់ទៅចោលខ្ញុំហើយ។ ខ្ញុំមិនដឹងថាត្រូវធ្វើម៉េចទៀតទេ។",
+    "hz": 350.43
+   },
+   {
+    "id": "after_crying_4",
+    "p": "locked_voices/anime/try/kid2/after_crying_4.wav",
+    "text": "គាត់ទៅចោលខ្ញុំហើយ។ ខ្ញុំមិនដឹងថាត្រូវធ្វើម៉េចទៀតទេ។",
+    "hz": 372.67
+   }
+  ]
+ },
+ "worried": {
+  "clips": [
+   {
+    "id": "worried_1",
+    "p": "locked_voices/anime/try/kid2/worried_1.wav",
+    "text": "គាត់ទៅយូរហើយ ម៉េចមិនទាន់ត្រឡប់មកវិញទៀត?",
+    "hz": 279.84
+   },
+   {
+    "id": "worried_5",
+    "p": "locked_voices/anime/try/kid2/worried_5.wav",
+    "text": "គាត់ទៅយូរហើយ ម៉េចមិនទាន់ត្រឡប់មកវិញទៀត?",
+    "hz": 286.12
+   }
+  ]
+ },
+ "afraid": {
+  "clips": [
+   {
+    "id": "afraid_5",
+    "p": "locked_voices/anime/try/kid2/afraid_5.wav",
+    "text": "កុំចូលមក! មានអ្វីមួយនៅក្នុងទីងងឹតនោះ!",
+    "hz": 421.5
+   },
+   {
+    "id": "afraid_7",
+    "p": "locked_voices/anime/try/kid2/afraid_7.wav",
+    "text": "កុំចូលមក! មានអ្វីមួយនៅក្នុងទីងងឹតនោះ!",
+    "hz": 452.38
+   }
+  ]
+ },
+ "shocked": {
+  "clips": [
+   {
+    "id": "shocked_4",
+    "p": "locked_voices/anime/try/kid2/shocked_4.wav",
+    "text": "ម៉េចអ៊ីចឹង? មិនអាចទៅរួចទេ! ឯងនៅរស់ទេហ៎?",
+    "hz": 473.48
+   },
+   {
+    "id": "shocked_7",
+    "p": "locked_voices/anime/try/kid2/shocked_7.wav",
+    "text": "ម៉េចអ៊ីចឹង? មិនអាចទៅរួចទេ! ឯងនៅរស់ទេហ៎?",
+    "hz": 399.39
+   }
+  ]
+ },
+ "begging": {
+  "clips": [
+   {
+    "id": "begging_6",
+    "p": "locked_voices/anime/try/kid2/begging_6.wav",
+    "text": "ខ្ញុំសូមអង្វរ! កុំធ្វើបាបគាត់ គាត់មិនដឹងរឿងអីទេ!",
+    "hz": 352.51
+   },
+   {
+    "id": "begging_3",
+    "p": "locked_voices/anime/try/kid2/begging_3.wav",
+    "text": "ខ្ញុំសូមអង្វរ! កុំធ្វើបាបគាត់ គាត់មិនដឹងរឿងអីទេ!",
+    "hz": 340.59
+   }
+  ]
+ },
+ "angry": {
+  "clips": [
+   {
+    "id": "angry_2",
+    "p": "locked_voices/anime/try/kid2/angry_2.wav",
+    "text": "ឈប់រំខានខ្ញុំទៅ! ខ្ញុំធុញហើយ!",
+    "hz": 354.43
+   },
+   {
+    "id": "angry_1",
+    "p": "locked_voices/anime/try/kid2/angry_1.wav",
+    "text": "ឈប់រំខានខ្ញុំទៅ! ខ្ញុំធុញហើយ!",
+    "hz": 405.26
+   }
+  ]
+ },
+ "mad": {
+  "clips": [
+   {
+    "id": "mad_1",
+    "p": "locked_voices/anime/try/kid2/mad_1.wav",
+    "text": "ខ្ញុំខឹងបងហើយ! ខ្ញុំមិនលេងជាមួយបងទៀតទេ!",
+    "hz": 414.05
+   },
+   {
+    "id": "mad_4",
+    "p": "locked_voices/anime/try/kid2/mad_4.wav",
+    "text": "ខ្ញុំខឹងបងហើយ! ខ្ញុំមិនលេងជាមួយបងទៀតទេ!",
+    "hz": 453.61
+   }
+  ]
+ },
+ "cold": {
+  "clips": [
+   {
+    "id": "cold_2",
+    "p": "locked_voices/anime/try/kid2/cold_2.wav",
+    "text": "ខ្ញុំខ្លាំងជាងគេ! បងចាញ់ខ្ញុំហើយ!",
+    "hz": 342.12
+   },
+   {
+    "id": "cold_1",
+    "p": "locked_voices/anime/try/kid2/cold_1.wav",
+    "text": "ខ្ញុំខ្លាំងជាងគេ! បងចាញ់ខ្ញុំហើយ!",
+    "hz": 323.98
+   }
+  ]
+ },
+ "whispering": {
+  "clips": [
+   {
+    "id": "whispering_2",
+    "p": "locked_voices/anime/try/kid2/whispering_2.wav",
+    "text": "ស្ងាត់សិន កុំមាត់។ ពួកវានៅខាងក្រៅ។",
+    "hz": 274.68
+   },
+   {
+    "id": "whispering_3",
+    "p": "locked_voices/anime/try/kid2/whispering_3.wav",
+    "text": "ស្ងាត់សិន កុំមាត់។ ពួកវានៅខាងក្រៅ។",
+    "hz": 347.83
+   }
+  ]
+ }
+}

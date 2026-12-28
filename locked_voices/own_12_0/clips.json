@@ -1,0 +1,82 @@
+{
+ "normal_talk": {
+  "clips": [
+   {
+    "id": "normal_talk_2",
+    "p": "locked_voices/own_12_0/try/normal_talk_2.wav",
+    "text": "ថ្ងៃនេះទៅផ្សារទេ? ខ្ញុំចង់ទិញបន្លែបន្តិច។",
+    "hz": 187.02
+   },
+   {
+    "id": "normal_talk_1",
+    "p": "locked_voices/own_12_0/try/normal_talk_1.wav",
+    "text": "ថ្ងៃនេះទៅផ្សារទេ? ខ្ញុំចង់ទិញបន្លែបន្តិច។",
+    "hz": 199.84
+   }
+  ]
+ },
+ "worried": {
+  "clips": [
+   {
+    "id": "worried_0",
+    "p": "locked_voices/own_12_0/try/worried_0.wav",
+    "text": "ម៉េចនៅមិនទាន់មកទៀត... ម៉ោងប៉ុន្មានហើយហ្នឹង?",
+    "hz": 190.4
+   },
+   {
+    "id": "worried_1",
+    "p": "locked_voices/own_12_0/try/worried_1.wav",
+    "text": "ម៉េចនៅមិនទាន់មកទៀត... ម៉ោងប៉ុន្មានហើយហ្នឹង?",
+    "hz": 231.88
+   }
+  ]
+ },
+ "sad_annoyed": {
+  "clips": [
+   {
+    "id": "sad_annoyed_1",
+    "p": "locked_voices/own_12_0/try/sad_annoyed_1.wav",
+    "text": "ខ្ញុំប្រាប់ហើយ! ម៉េចមិនស្ដាប់ខ្ញុំ?",
+    "hz": 240.99
+   },
+   {
+    "id": "sad_annoyed_2",
+    "p": "locked_voices/own_12_0/try/sad_annoyed_2.wav",
+    "text": "ខ្ញុំប្រាប់ហើយ! ម៉េចមិនស្ដាប់ខ្ញុំ?",
+    "hz": 196.29
+   }
+  ]
+ },
+ "scared": {
+  "clips": [
+   {
+    "id": "scared_3",
+    "p": "locked_voices/own_12_0/try/scared_3.wav",
+    "text": "មានអ្នកណានៅខាងក្រៅហ្នឹង? ខ្ញុំខ្លាចណាស់!",
+    "hz": 245.24
+   },
+   {
+    "id": "scared_1",
+    "p": "locked_voices/own_12_0/try/scared_1.wav",
+    "text": "មានអ្នកណានៅខាងក្រៅហ្នឹង? ខ្ញុំខ្លាចណាស់!",
+    "hz": 170.35
+   }
+  ]
+ },
+ "happy": {
+  "clips": [
+   {
+    "id": "happy_2",
+    "p": "locked_voices/own_12_0/try/happy_2.wav",
+    "text": "ល្អណាស់! អស្ចារ្យណាស់! ម្ដងទៀត!",
+    "hz": 223.49
+   },
+   {
+    "id": "happy_4",
+    "p": "locked_voices/own_12_0/try/happy_4.wav",
+    "text": "ល្អណាស់! អស្ចារ្យណាស់! ម្ដងទៀត!",
+    "hz": 201.15
+   }
+  ]
+ }
+}

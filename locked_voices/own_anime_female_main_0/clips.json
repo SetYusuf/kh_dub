@@ -1,0 +1,226 @@
+{
+ "normal": {
+  "clips": [
+   {
+    "id": "normal_3",
+    "p": "locked_voices/anime/try/female_main/normal_3.wav",
+    "text": "ស្អែកព្រលឹម យើងចេញដំណើរជាមួយគ្នា។ ឯងត្រៀមខ្លួនរួចហើយឬនៅ?",
+    "hz": 274.57
+   },
+   {
+    "id": "normal_0",
+    "p": "locked_voices/anime/try/female_main/normal_0.wav",
+    "text": "ស្អែកព្រលឹម យើងចេញដំណើរជាមួយគ្នា។ ឯងត្រៀមខ្លួនរួចហើយឬនៅ?",
+    "hz": 270.38
+   }
+  ]
+ },
+ "happy": {
+  "clips": [
+   {
+    "id": "happy_4",
+    "p": "locked_voices/anime/try/female_main/happy_4.wav",
+    "text": "ពិតមែនហ៎? អស្ចារ្យណាស់! យើងឈ្នះហើយ!",
+    "hz": 332.97
+   },
+   {
+    "id": "happy_7",
+    "p": "locked_voices/anime/try/female_main/happy_7.wav",
+    "text": "ពិតមែនហ៎? អស្ចារ្យណាស់! យើងឈ្នះហើយ!",
+    "hz": 272.44
+   }
+  ]
+ },
+ "after_laughing": {
+  "clips": [
+   {
+    "id": "after_laughing_7",
+    "p": "locked_voices/anime/try/female_main/after_laughing_7.wav",
+    "text": "ឯងនេះកំប្លែងមែន! ខ្ញុំសើចរហូតឈឺពោះហើយ!",
+    "hz": 276.5
+   },
+   {
+    "id": "after_laughing_6",
+    "p": "locked_voices/anime/try/female_main/after_laughing_6.wav",
+    "text": "ឯងនេះកំប្លែងមែន! ខ្ញុំសើចរហូតឈឺពោះហើយ!",
+    "hz": 328.54
+   }
+  ]
+ },
+ "warm": {
+  "clips": [
+   {
+    "id": "warm_6",
+    "p": "locked_voices/anime/try/female_main/warm_6.wav",
+    "text": "កុំបារម្ភអី ខ្ញុំនៅទីនេះ ខ្ញុំនឹងការពារឯង។",
+    "hz": 278.91
+   },
+   {
+    "id": "warm_5",
+    "p": "locked_voices/anime/try/female_main/warm_5.wav",
+    "text": "កុំបារម្ភអី ខ្ញុំនៅទីនេះ ខ្ញុំនឹងការពារឯង។",
+    "hz": 266.77
+   }
+  ]
+ },
+ "sad": {
+  "clips": [
+   {
+    "id": "sad_0",
+    "p": "locked_voices/anime/try/female_main/sad_0.wav",
+    "text": "ខ្ញុំខំអស់ពីចិត្តហើយ តែនៅតែជួយគាត់មិនបាន។",
+    "hz": 265.55
+   },
+   {
+    "id": "sad_1",
+    "p": "locked_voices/anime/try/female_main/sad_1.wav",
+    "text": "ខ្ញុំខំអស់ពីចិត្តហើយ តែនៅតែជួយគាត់មិនបាន។",
+    "hz": 269.49
+   }
+  ]
+ },
+ "after_crying": {
+  "clips": [
+   {
+    "id": "after_crying_7",
+    "p": "locked_voices/anime/try/female_main/after_crying_7.wav",
+    "text": "គាត់ទៅចោលខ្ញុំហើយ។ ខ្ញុំមិនដឹងថាត្រូវធ្វើម៉េចទៀតទេ។",
+    "hz": 253.5
+   },
+   {
+    "id": "after_crying_0",
+    "p": "locked_voices/anime/try/female_main/after_crying_0.wav",
+    "text": "គាត់ទៅចោលខ្ញុំហើយ។ ខ្ញុំមិនដឹងថាត្រូវធ្វើម៉េចទៀតទេ។",
+    "hz": 287.76
+   }
+  ]
+ },
+ "worried": {
+  "clips": [
+   {
+    "id": "worried_7",
+    "p": "locked_voices/anime/try/female_main/worried_7.wav",
+    "text": "គាត់ទៅយូរហើយ ម៉េចមិនទាន់ត្រឡប់មកវិញទៀត?",
+    "hz": 231.96
+   },
+   {
+    "id": "worried_6",
+    "p": "locked_voices/anime/try/female_main/worried_6.wav",
+    "text": "គាត់ទៅយូរហើយ ម៉េចមិនទាន់ត្រឡប់មកវិញទៀត?",
+    "hz": 263.63
+   }
+  ]
+ },
+ "afraid": {
+  "clips": [
+   {
+    "id": "afraid_3",
+    "p": "locked_voices/anime/try/female_main/afraid_3.wav",
+    "text": "កុំចូលមក! មានអ្វីមួយនៅក្នុងទីងងឹតនោះ!",
+    "hz": 262.12
+   },
+   {
+    "id": "afraid_0",
+    "p": "locked_voices/anime/try/female_main/afraid_0.wav",
+    "text": "កុំចូលមក! មានអ្វីមួយនៅក្នុងទីងងឹតនោះ!",
+    "hz": 292.74
+   }
+  ]
+ },
+ "shocked": {
+  "clips": [
+   {
+    "id": "shocked_6",
+    "p": "locked_voices/anime/try/female_main/shocked_6.wav",
+    "text": "ម៉េចអ៊ីចឹង? មិនអាចទៅរួចទេ! ឯងនៅរស់ទេហ៎?",
+    "hz": 334.96
+   },
+   {
+    "id": "shocked_3",
+    "p": "locked_voices/anime/try/female_main/shocked_3.wav",
+    "text": "ម៉េចអ៊ីចឹង? មិនអាចទៅរួចទេ! ឯងនៅរស់ទេហ៎?",
+    "hz": 327.33
+   }
+  ]
+ },
+ "begging": {
+  "clips": [
+   {
+    "id": "begging_6",
+    "p": "locked_voices/anime/try/female_main/begging_6.wav",
+    "text": "ខ្ញុំសូមអង្វរ! កុំធ្វើបាបគាត់ គាត់មិនដឹងរឿងអីទេ!",
+    "hz": 267.44
+   },
+   {
+    "id": "begging_5",
+    "p": "locked_voices/anime/try/female_main/begging_5.wav",
+    "text": "ខ្ញុំសូមអង្វរ! កុំធ្វើបាបគាត់ គាត់មិនដឹងរឿងអីទេ!",
+    "hz": 271.96
+   }
+  ]
+ },
+ "angry": {
+  "clips": [
+   {
+    "id": "angry_6",
+    "p": "locked_voices/anime/try/female_main/angry_6.wav",
+    "text": "ឈប់និយាយទៅ! ខ្ញុំធុញនឹងស្ដាប់ហើយ!",
+    "hz": 301.47
+   },
+   {
+    "id": "angry_7",
+    "p": "locked_voices/anime/try/female_main/angry_7.wav",
+    "text": "ឈប់និយាយទៅ! ខ្ញុំធុញនឹងស្ដាប់ហើយ!",
+    "hz": 298.27
+   }
+  ]
+ },
+ "mad": {
+  "clips": [
+   {
+    "id": "mad_2",
+    "p": "locked_voices/anime/try/female_main/mad_2.wav",
+    "text": "ឯងហ៊ានក្បត់ខ្ញុំ! ថ្ងៃនេះ ខ្ញុំមិនលើកលែងឲ្យឯងទេ!",
+    "hz": 375.03
+   },
+   {
+    "id": "mad_5",
+    "p": "locked_voices/anime/try/female_main/mad_5.wav",
+    "text": "ឯងហ៊ានក្បត់ខ្ញុំ! ថ្ងៃនេះ ខ្ញុំមិនលើកលែងឲ្យឯងទេ!",
+    "hz": 289.24
+   }
+  ]
+ },
+ "cold": {
+  "clips": [
+   {
+    "id": "cold_1",
+    "p": "locked_voices/anime/try/female_main/cold_1.wav",
+    "text": "ឯងគិតថា ឯងឈ្នះខ្ញុំបានឬ? ចាំមើលទៅ។",
+    "hz": 274.87
+   },
+   {
+    "id": "cold_6",
+    "p": "locked_voices/anime/try/female_main/cold_6.wav",
+    "text": "ឯងគិតថា ឯងឈ្នះខ្ញុំបានឬ? ចាំមើលទៅ។",
+    "hz": 288.51
+   }
+  ]
+ },
+ "whispering": {
+  "clips": [
+   {
+    "id": "whispering_4",
+    "p": "locked_voices/anime/try/female_main/whispering_4.wav",
+    "text": "ស្ងាត់សិន កុំមាត់។ ពួកវានៅខាងក្រៅ។",
+    "hz": 232.33
+   },
+   {
+    "id": "whispering_1",
+    "p": "locked_voices/anime/try/female_main/whispering_1.wav",
+    "text": "ស្ងាត់សិន កុំមាត់។ ពួកវានៅខាងក្រៅ។",
+    "hz": 243.24
+   }
+  ]
+ }
+}

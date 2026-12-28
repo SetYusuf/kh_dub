@@ -1,0 +1,220 @@
+{
+ "normal": {
+  "clips": [
+   {
+    "id": "normal_16",
+    "p": "locked_voices/anime/try/male_fat/normal_16.wav",
+    "text": "ស្អែកព្រលឹម យើងចេញដំណើរជាមួយគ្នា។ ឯងត្រៀមខ្លួនរួចហើយឬនៅ?",
+    "hz": 106.43
+   },
+   {
+    "id": "normal_20",
+    "p": "locked_voices/anime/try/male_fat/normal_20.wav",
+    "text": "ស្អែកព្រលឹម យើងចេញដំណើរជាមួយគ្នា។ ឯងត្រៀមខ្លួនរួចហើយឬនៅ?",
+    "hz": 98.08
+   }
+  ]
+ },
+ "happy": {
+  "clips": [
+   {
+    "id": "happy_16",
+    "p": "locked_voices/anime/try/male_fat/happy_16.wav",
+    "text": "ពិតមែនហ៎? អស្ចារ្យណាស់! យើងឈ្នះហើយ!",
+    "hz": 94.82
+   },
+   {
+    "id": "happy_18",
+    "p": "locked_voices/anime/try/male_fat/happy_18.wav",
+    "text": "ពិតមែនហ៎? អស្ចារ្យណាស់! យើងឈ្នះហើយ!",
+    "hz": 114.31
+   }
+  ]
+ },
+ "after_laughing": {
+  "clips": [
+   {
+    "id": "after_laughing_5",
+    "p": "locked_voices/anime/try/male_fat/after_laughing_5.wav",
+    "text": "ឯងនេះកំប្លែងមែន! ខ្ញុំសើចរហូតឈឺពោះហើយ!",
+    "hz": 115.59
+   },
+   {
+    "id": "after_laughing_2",
+    "p": "locked_voices/anime/try/male_fat/after_laughing_2.wav",
+    "text": "ឯងនេះកំប្លែងមែន! ខ្ញុំសើចរហូតឈឺពោះហើយ!",
+    "hz": 115.92
+   }
+  ]
+ },
+ "warm": {
+  "clips": [
+   {
+    "id": "warm_7",
+    "p": "locked_voices/anime/try/male_fat/warm_7.wav",
+    "text": "កុំបារម្ភអី ខ្ញុំនៅទីនេះ ខ្ញុំនឹងការពារឯង។",
+    "hz": 112.1
+   },
+   {
+    "id": "warm_0",
+    "p": "locked_voices/anime/try/male_fat/warm_0.wav",
+    "text": "កុំបារម្ភអី ខ្ញុំនៅទីនេះ ខ្ញុំនឹងការពារឯង។",
+    "hz": 111.75
+   }
+  ]
+ },
+ "sad": {
+  "clips": [
+   {
+    "id": "sad_23",
+    "p": "locked_voices/anime/try/male_fat/sad_23.wav",
+    "text": "ខ្ញុំខំអស់ពីចិត្តហើយ តែនៅតែជួយគាត់មិនបាន។",
+    "hz": 92.2
+   },
+   {
+    "id": "sad_21",
+    "p": "locked_voices/anime/try/male_fat/sad_21.wav",
+    "text": "ខ្ញុំខំអស់ពីចិត្តហើយ តែនៅតែជួយគាត់មិនបាន។",
+    "hz": 95.42
+   }
+  ]
+ },
+ "after_crying": {
+  "clips": [
+   {
+    "id": "after_crying_5",
+    "p": "locked_voices/anime/try/male_fat/after_crying_5.wav",
+    "text": "គាត់ទៅចោលខ្ញុំហើយ។ ខ្ញុំមិនដឹងថាត្រូវធ្វើម៉េចទៀតទេ។",
+    "hz": 103.58
+   },
+   {
+    "id": "after_crying_19",
+    "p": "locked_voices/anime/try/male_fat/after_crying_19.wav",
+    "text": "គាត់ទៅចោលខ្ញុំហើយ។ ខ្ញុំមិនដឹងថាត្រូវធ្វើម៉េចទៀតទេ។",
+    "hz": 103.55
+   }
+  ]
+ },
+ "worried": {
+  "clips": [
+   {
+    "id": "worried_5",
+    "p": "locked_voices/anime/try/male_fat/worried_5.wav",
+    "text": "គាត់ទៅយូរហើយ ម៉េចមិនទាន់ត្រឡប់មកវិញទៀត?",
+    "hz": 101.19
+   },
+   {
+    "id": "worried_4",
+    "p": "locked_voices/anime/try/male_fat/worried_4.wav",
+    "text": "គាត់ទៅយូរហើយ ម៉េចមិនទាន់ត្រឡប់មកវិញទៀត?",
+    "hz": 100.96
+   }
+  ]
+ },
+ "afraid": {
+  "clips": [
+   {
+    "id": "afraid_18",
+    "p": "locked_voices/anime/try/male_fat/afraid_18.wav",
+    "text": "កុំចូលមក! មានអ្វីមួយនៅក្នុងទីងងឹតនោះ!",
+    "hz": 114.69
+   },
+   {
+    "id": "afraid_19",
+    "p": "locked_voices/anime/try/male_fat/afraid_19.wav",
+    "text": "កុំចូលមក! មានអ្វីមួយនៅក្នុងទីងងឹតនោះ!",
+    "hz": 126.78
+   }
+  ]
+ },
+ "shocked": {
+  "clips": [
+   {
+    "id": "shocked_22",
+    "p": "locked_voices/anime/try/male_fat/shocked_22.wav",
+    "text": "ម៉េចអ៊ីចឹង? មិនអាចទៅរួចទេ! ឯងនៅរស់ទេហ៎?",
+    "hz": 121.36
+   }
+  ]
+ },
+ "begging": {
+  "clips": [
+   {
+    "id": "begging_17",
+    "p": "locked_voices/anime/try/male_fat/begging_17.wav",
+    "text": "ខ្ញុំសូមអង្វរ! កុំធ្វើបាបគាត់ គាត់មិនដឹងរឿងអីទេ!",
+    "hz": 105.48
+   },
+   {
+    "id": "begging_21",
+    "p": "locked_voices/anime/try/male_fat/begging_21.wav",
+    "text": "ខ្ញុំសូមអង្វរ! កុំធ្វើបាបគាត់ គាត់មិនដឹងរឿងអីទេ!",
+    "hz": 120.86
+   }
+  ]
+ },
+ "angry": {
+  "clips": [
+   {
+    "id": "angry_20",
+    "p": "locked_voices/anime/try/male_fat/angry_20.wav",
+    "text": "ឈប់និយាយទៅ! ខ្ញុំធុញនឹងស្ដាប់ហើយ!",
+    "hz": 115.5
+   },
+   {
+    "id": "angry_4",
+    "p": "locked_voices/anime/try/male_fat/angry_4.wav",
+    "text": "ឈប់និយាយទៅ! ខ្ញុំធុញនឹងស្ដាប់ហើយ!",
+    "hz": 111.55
+   }
+  ]
+ },
+ "mad": {
+  "clips": [
+   {
+    "id": "mad_16",
+    "p": "locked_voices/anime/try/male_fat/mad_16.wav",
+    "text": "ឯងហ៊ានក្បត់ខ្ញុំ! ថ្ងៃនេះ ខ្ញុំមិនលើកលែងឲ្យឯងទេ!",
+    "hz": 114.72
+   },
+   {
+    "id": "mad_18",
+    "p": "locked_voices/anime/try/male_fat/mad_18.wav",
+    "text": "ឯងហ៊ានក្បត់ខ្ញុំ! ថ្ងៃនេះ ខ្ញុំមិនលើកលែងឲ្យឯងទេ!",
+    "hz": 109.43
+   }
+  ]
+ },
+ "cold": {
+  "clips": [
+   {
+    "id": "cold_21",
+    "p": "locked_voices/anime/try/male_fat/cold_21.wav",
+    "text": "ឯងគិតថា ឯងឈ្នះខ្ញុំបានឬ? ចាំមើលទៅ។",
+    "hz": 99.65
+   },
+   {
+    "id": "cold_5",
+    "p": "locked_voices/anime/try/male_fat/cold_5.wav",
+    "text": "ឯងគិតថា ឯងឈ្នះខ្ញុំបានឬ? ចាំមើលទៅ។",
+    "hz": 104.74
+   }
+  ]
+ },
+ "whispering": {
+  "clips": [
+   {
+    "id": "whispering_6",
+    "p": "locked_voices/anime/try/male_fat/whispering_6.wav",
+    "text": "ស្ងាត់សិន កុំមាត់។ ពួកវានៅខាងក្រៅ។",
+    "hz": 94.4
+   },
+   {
+    "id": "whispering_7",
+    "p": "locked_voices/anime/try/male_fat/whispering_7.wav",
+    "text": "ស្ងាត់សិន កុំមាត់។ ពួកវានៅខាងក្រៅ។",
+    "hz": 116.5
+   }
+  ]
+ }
+}

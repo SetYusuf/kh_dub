@@ -1,0 +1,66 @@
+{
+ "loving": {
+  "clips": [
+   {
+    "id": "loving_4",
+    "p": "locked_voices/own_19_0/try/loving_4.wav",
+    "text": "បង... អូនស្រឡាញ់បងណា... នៅជាមួយអូនណា។",
+    "hz": 297.91
+   },
+   {
+    "id": "loving_2",
+    "p": "locked_voices/own_19_0/try/loving_2.wav",
+    "text": "បង... អូនស្រឡាញ់បងណា... នៅជាមួយអូនណា។",
+    "hz": 287.33
+   }
+  ]
+ },
+ "worried": {
+  "clips": [
+   {
+    "id": "worried_7",
+    "p": "locked_voices/own_19_0/try/worried_7.wav",
+    "text": "ម៉េចនៅមិនទាន់មកទៀត... ម៉ោងប៉ុន្មានហើយហ្នឹង?",
+    "hz": 312.32
+   },
+   {
+    "id": "worried_5",
+    "p": "locked_voices/own_19_0/try/worried_5.wav",
+    "text": "ម៉េចនៅមិនទាន់មកទៀត... ម៉ោងប៉ុន្មានហើយហ្នឹង?",
+    "hz": 335.37
+   }
+  ]
+ },
+ "annoyed_and_angry": {
+  "clips": [
+   {
+    "id": "annoyed_and_angry_7",
+    "p": "locked_voices/own_19_0/try/annoyed_and_angry_7.wav",
+    "text": "ឈប់និយាយទៅ! ខ្ញុំធុញណាស់ហើយ!",
+    "hz": 366.29
+   },
+   {
+    "id": "annoyed_and_angry_3",
+    "p": "locked_voices/own_19_0/try/annoyed_and_angry_3.wav",
+    "text": "ឈប់និយាយទៅ! ខ្ញុំធុញណាស់ហើយ!",
+    "hz": 326.63
+   }
+  ]
+ },
+ "sad_annoyed": {
+  "clips": [
+   {
+    "id": "sad_annoyed_4",
+    "p": "locked_voices/own_19_0/try/sad_annoyed_4.wav",
+    "text": "ខ្ញុំប្រាប់ហើយ! ម៉េចមិនស្ដាប់ខ្ញុំ?",
+    "hz": 289.61
+   },
+   {
+    "id": "sad_annoyed_7",
+    "p": "locked_voices/own_19_0/try/sad_annoyed_7.wav",
+    "text": "ខ្ញុំប្រាប់ហើយ! ម៉េចមិនស្ដាប់ខ្ញុំ?",
+    "hz": 346.06
+   }
+  ]
+ }
+}

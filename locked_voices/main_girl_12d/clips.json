@@ -1,0 +1,42 @@
+{
+ "happy": [
+  {
+   "id": "31",
+   "p": "locked_voices/main_girl_12d/31.wav",
+   "text": "ពិតមែនហ៎? ល្អណាស់! ខ្ញុំសប្បាយចិត្តណាស់!",
+   "english": "Really? That's great! I'm so happy!",
+   "hz": 321,
+   "energy": 0.56
+  }
+ ],
+ "annoyed_and_angry": [
+  {
+   "id": "32",
+   "p": "locked_voices/main_girl_12d/32.wav",
+   "text": "ឯងរំខានណាស់! ឈប់ទៅ! ចេញឲ្យឆ្ងាយ!",
+   "english": "You're so annoying! Stop it! Get away!",
+   "hz": 419,
+   "energy": 0.73
+  }
+ ],
+ "begging_SPECIAL": [
+  {
+   "id": "33",
+   "p": "locked_voices/main_girl_12d/33.wav",
+   "text": "កុំទៅណា... ខ្ញុំសុំអង្វរ... កុំចោលខ្ញុំ!",
+   "english": "Don't go... I'm begging you... don't leave me!",
+   "hz": 338,
+   "energy": 0.44
+  }
+ ],
+ "whispering": [
+  {
+   "id": "34",
+   "p": "locked_voices/main_girl_12d/34.wav",
+   "text": "ស្ងាត់... កុំមាត់... គេមកហើយ...",
+   "english": "Quiet... don't make a sound... they're coming...",
+   "hz": 340,
+   "energy": 0.37
+  }
+ ]
+}

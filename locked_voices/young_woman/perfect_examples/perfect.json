@@ -1,0 +1,69 @@
+[
+ {
+  "id": "12d",
+  "feeling": "beg",
+  "title": "Begging",
+  "english": "I'm begging you... don't go... don't leave me!",
+  "file": "locked_voices/young_woman/perfect_examples/12d_beg.wav",
+  "text": "សូមអង្វរបង... កុំទៅណា... កុំទុកអូនចោល!",
+  "direction": "begging, desperate, close to tears",
+  "verdict": "PERFECT: sounds human; mood swings up and down, fast and then slows down. Use as the acting example for other emotions.",
+  "made_from": "beg_y1.wav",
+  "scores": {
+   "ar": 0.329,
+   "val": 0.192,
+   "f0": 308.68,
+   "rng": 2.87,
+   "sim": 0.776,
+   "cer": 0.103,
+   "speech": 4.7,
+   "hnr": 23.85
+  }
+ },
+ {
+  "id": "5a",
+  "feeling": "sad",
+  "file": "locked_voices/young_woman/perfect_examples/5a_sad.wav",
+  "text": "[sigh] អូន... អូននឹកគាត់ណាស់... គាត់មិនមកវិញទេ។",
+  "direction": "very sad, voice low and shaky, close to tears",
+  "verdict": "PERFECT: her voice and sad emotion. Use as the voice example.",
+  "made_from": "a_sad_s1.wav",
+  "scores": {
+   "ar": 0.284,
+   "val": 0.257,
+   "f0": 266.79,
+   "rng": 1.64,
+   "sim": 0.725,
+   "cer": 0.161,
+   "speech": 3.59,
+   "hnr": 22.02
+  },
+  "title": "Sad",
+  "english": "I... I miss them so much... they're not coming back."
+ },
+ {
+  "id": "3p",
+  "feeling": "laugh",
+  "title": "Laughing (THE VOICE)",
+  "english": "Look at your face! So funny! Hahaha!",
+  "file": "locked_voices/young_woman/perfect_examples/3p_laugh_VOICE.wav",
+  "text": "[laughing] មើលមុខឯងទៅ! កំប្លែងណាស់! ហាហាហា!",
+  "direction": "joking with friends, laughing openly, bright clear voice",
+  "verdict": "PERFECT as the VOICE; 12d and 5a are the examples for emotion",
+  "made_from": "laugh_r1.wav",
+  "way": "r",
+  "perfect": true,
+  "scores": {
+   "ar": 0.783,
+   "val": 0.787,
+   "f0": 325.74,
+   "rng": 14.51,
+   "sim": 0.729,
+   "cer": 0.556,
+   "speech": 3.45,
+   "hnr": 14.86,
+   "swing": 14.823282920951584,
+   "stop": 0.51
+  }
+ }
+]
