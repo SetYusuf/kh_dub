@@ -1,0 +1,51 @@
+{
+ "Elder": {
+  "voice": "15",
+  "semitones": 0.0,
+  "formant": 1.0,
+  "way": "own",
+  "kind": "old man",
+  "type": "old man",
+  "who": "white-haired elder: furious, proud",
+  "lead": false,
+  "gain": -2,
+  "sample": "5d72cbc9ed6dcd0c15e82ab295c5e934"
+ },
+ "Hero": {
+  "voice": "6",
+  "kind": "man",
+  "semitones": 3.5,
+  "formant": 1.04,
+  "pace": 1.0,
+  "gain": -1,
+  "lead": true,
+  "age": "young man lead",
+  "type": "young man",
+  "who": "He Pingsheng, hero in blue: cold, proud",
+  "sample": "3bcee86f6efadcaa0dd82cf9f4ed9eef"
+ },
+ "Lady": {
+  "voice": "9",
+  "semitones": 0.0,
+  "formant": 1.0,
+  "way": "own",
+  "kind": "woman",
+  "type": "mature woman",
+  "who": "elder Jingxin in light blue: proud, furious, sharp",
+  "lead": false,
+  "gain": -2,
+  "sample": "b9a921e17a6fb004b237aa10b20d681c"
+ },
+ "Lord": {
+  "voice": "14",
+  "semitones": 0.0,
+  "formant": 1.0,
+  "way": "own",
+  "kind": "man",
+  "type": "mature man",
+  "who": "city lord, gold robe, black beard: dignified",
+  "lead": false,
+  "gain": -2,
+  "sample": "6bc79d856fe3b80ff0348273edad306c"
+ }
+}

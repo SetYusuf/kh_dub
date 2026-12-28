@@ -1,0 +1,112 @@
+{
+ "_": "Voice by gender and age. Men approved 2026-12-23: do not change. Women: never raise pitch or formant (sounds forced); age comes from the sample, the acting direction in women.py and the pace. Children keep the approved way.",
+ "young man lead": {
+  "voice": "6",
+  "kind": "man",
+  "semitones": 3.5,
+  "formant": 1.04,
+  "pace": 1.0,
+  "gain": -1
+ },
+ "young man": {
+  "voice": "2",
+  "kind": "man",
+  "semitones": 1,
+  "formant": 1.0,
+  "pace": 1.05
+ },
+ "older man": {
+  "voice": "2",
+  "kind": "man",
+  "semitones": -2,
+  "formant": 0.97,
+  "pace": 0.95
+ },
+ "old man": {
+  "voice": "4",
+  "kind": "old man",
+  "semitones": 0,
+  "formant": 1.0,
+  "pace": 0.95
+ },
+ "boy": {
+  "voice": "2",
+  "kind": "boy",
+  "semitones": 6,
+  "formant": 1.12,
+  "pace": 1.05,
+  "gain": -1.5
+ },
+ "girl child lead": {
+  "voice": "5",
+  "kind": "girl",
+  "semitones": 5,
+  "formant": 1.05,
+  "pace": 1.0,
+  "gain": -2
+ },
+ "girl child": {
+  "voice": "1",
+  "kind": "girl",
+  "semitones": 5,
+  "formant": 1.1,
+  "pace": 1.05,
+  "gain": -1.5
+ },
+ "teen girl lead": {
+  "voice": "5",
+  "kind": "woman",
+  "formant": 1.0,
+  "pace": 1.02,
+  "semitones": 0
+ },
+ "teen girl": {
+  "voice": "1",
+  "kind": "woman",
+  "formant": 1.0,
+  "pace": 1.02,
+  "semitones": 0
+ },
+ "young woman lead": {
+  "voice": "5",
+  "kind": "woman",
+  "formant": 1.0,
+  "pace": 1.0,
+  "semitones": 0
+ },
+ "young woman": {
+  "voice": "1",
+  "kind": "woman",
+  "formant": 1.0,
+  "pace": 1.0,
+  "semitones": 0
+ },
+ "mature woman lead": {
+  "voice": "5",
+  "kind": "woman",
+  "formant": 0.98,
+  "pace": 0.98,
+  "semitones": -1
+ },
+ "mature woman": {
+  "voice": "1",
+  "kind": "woman",
+  "formant": 0.98,
+  "pace": 0.97,
+  "semitones": -1
+ },
+ "old woman lead": {
+  "voice": "5",
+  "kind": "old woman",
+  "formant": 0.96,
+  "pace": 0.94,
+  "semitones": -2
+ },
+ "old woman": {
+  "voice": "3",
+  "kind": "old woman",
+  "semitones": 0,
+  "formant": 1.0,
+  "pace": 0.94
+ }
+}

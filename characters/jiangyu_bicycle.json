@@ -1,0 +1,27 @@
+{
+ "Girl": {
+  "voice": "19",
+  "semitones": 0.0,
+  "formant": 1.0,
+  "way": "own",
+  "kind": "woman",
+  "type": "young woman",
+  "who": "main girl",
+  "lead": true,
+  "gain": 1.6,
+  "sample": "b24a0d0ad4f04e844730c3440fc5e4f8"
+ },
+ "JiangYu": {
+  "voice": "6",
+  "kind": "man",
+  "semitones": 3.5,
+  "formant": 1.04,
+  "pace": 1.0,
+  "gain": -1,
+  "lead": true,
+  "age": "young man lead",
+  "type": "young man",
+  "who": "main man",
+  "sample": "3bcee86f6efadcaa0dd82cf9f4ed9eef"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "Husband": {
+  "voice": "2",
+  "semitones": 1.0,
+  "formant": 1.0,
+  "way": "own",
+  "kind": "man",
+  "type": "young man",
+  "who": "sick scholar, grey robe: weak, gentle, then terrified",
+  "lead": false,
+  "gain": -2,
+  "sample": "0497c0a286a69424353b56e7e0b5cda0"
+ },
+ "Wife": {
+  "voice": "19",
+  "semitones": 0.0,
+  "formant": 1.0,
+  "way": "own",
+  "kind": "woman",
+  "type": "young woman",
+  "who": "wife with the lantern (the fox): soft, caring, then afraid",
+  "lead": true,
+  "gain": 1.6,
+  "sample": "b24a0d0ad4f04e844730c3440fc5e4f8"
+ },
+ "Hunter": {
+  "voice": "6",
+  "kind": "man",
+  "semitones": 3.5,
+  "formant": 1.04,
+  "pace": 1.0,
+  "gain": -1,
+  "lead": true,
+  "age": "young man lead",
+  "type": "young man",
+  "who": "swordsman with the straw hat, black robe: cold, calm, dangerous",
+  "sample": "3bcee86f6efadcaa0dd82cf9f4ed9eef"
+ }
+}

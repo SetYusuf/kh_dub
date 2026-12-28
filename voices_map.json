@@ -1,0 +1,517 @@
+{
+ "1": {
+  "file": "Voice_folder/bg_female_finalize.mpeg",
+  "start": 0.08,
+  "end": 3.12,
+  "text": "ការអប់រំ និងការអានសៀវភៅ ជួយបើកទ្វារបញ្ញា។",
+  "fits": {
+   "young woman": 0,
+   "teen girl": 0.3,
+   "mature woman": 0.4
+  },
+  "hz": 229
+ },
+ "2": {
+  "file": "Voice_folder/bg_male_finalize.wav",
+  "start": 0.05,
+  "end": 4.35,
+  "text": "ខ្ញុំនឹងមិនបោះបង់ចោលឡើយ ទោះបីជាផ្លូវនៅខាងមុខពោរពេញទៅដោយបន្លា។",
+  "fits": {
+   "young man": 0.1,
+   "mature man": 0.2,
+   "teen boy": 0.5
+  },
+  "hz": 115
+ },
+ "3": {
+  "file": "Voice_folder/grandma_finalize.mp3",
+  "start": 0.05,
+  "end": 6.4,
+  "text": "ឆ្នាំទាំងអស់ដែលខ្ញុំបានចំណាយនៅទីក្រុងដ៏ធំ និងមមាញឹក មិនមែនជាឆ្នាំនៃការសម្រាក។",
+  "fits": {
+   "old woman": 0
+  },
+  "hz": 156
+ },
+ "4": {
+  "file": "Voice_folder/grandpa_voice.mpeg",
+  "start": 0.08,
+  "end": 3.0,
+  "text": "ការអប់រំ និងការអានសៀវភៅ ជួយបើកទ្វារបញ្ញា។",
+  "fits": {
+   "old man": 0
+  },
+  "hz": 105
+ },
+ "5": {
+  "file": "Voice_folder/main_female_finalze.mp3",
+  "start": 2.45,
+  "end": 6.83,
+  "text": "ថ្ងៃនេះខ្ញុំចង់និយាយអំពីសារៈសំខាន់នៃការរៀនសូត្រជារៀងរាល់ថ្ងៃ។",
+  "fits": {
+   "young woman": 0.1,
+   "teen girl": 0.3,
+   "mature woman": 0.4
+  },
+  "hz": 208
+ },
+ "6": {
+  "file": "Voice_folder/male_main_finalize.wav",
+  "start": 0.05,
+  "end": 3.16,
+  "text": "ប៉ុន្តែការពិតដែលរង់ចាំខ្ញុំនៅថ្ងៃត្រឡប់មកវិញ។",
+  "fits": {
+   "young man": 0.1,
+   "mature man": 0.2
+  },
+  "hz": 106
+ },
+ "7": {
+  "file": "Voice_folder/kid 1.wav",
+  "start": 1.0,
+  "fits": {
+   "boy": 0,
+   "girl": 0.3,
+   "small boy": 0.1,
+   "small girl": 0.3,
+   "teen boy": 0.6
+  },
+  "hz": 298,
+  "real": {
+   "start": 50.21,
+   "end": 53.86,
+   "text": "ក្រៅពីប្រាសាទអង្គរវត្ត នៅមានប្រាសាទបុរាណជាច្រើនទៀត។"
+  }
+ },
+ "8": {
+  "file": "Voice_folder/kid 2.wav",
+  "start": 1.0,
+  "fits": {
+   "girl": 0,
+   "boy": 0.2,
+   "small girl": 0,
+   "small boy": 0.1,
+   "teen girl": 0.6
+  },
+  "hz": 311,
+  "real": {
+   "start": 50.21,
+   "end": 53.86,
+   "text": "ក្រៅពីប្រាសាទអង្គរវត្ត នៅមានប្រាសាទបុរាណជាច្រើនទៀត។"
+  }
+ },
+ "9": {
+  "file": "Voice_folder/female middle age 1.wav",
+  "start": 1.0,
+  "fits": {
+   "mature woman": 0,
+   "young woman": 0.6,
+   "old woman": 0.7
+  },
+  "hz": 193,
+  "real": {
+   "start": 50.25,
+   "end": 53.9,
+   "text": "ក្រៅពីប្រាសាទអង្គរវត្ត នៅមានប្រាសាទបុរាណជាច្រើនទៀត។"
+  }
+ },
+ "10": {
+  "file": "Voice_folder/female middle age 2.wav",
+  "start": 1.0,
+  "fits": {
+   "mature woman": 0.1,
+   "young woman": 0.2,
+   "teen girl": 0.2
+  },
+  "hz": 265,
+  "real": {
+   "start": 50.187,
+   "end": 53.708,
+   "text": "ក្រៅពីប្រាសាទអង្គរវត្ត នៅមានប្រាសាទបុរាណជាច្រើនទៀត។"
+  }
+ },
+ "11": {
+  "file": "Voice_folder/female old 1.wav",
+  "start": 1.0,
+  "fits": {
+   "old woman": 0
+  },
+  "hz": 177,
+  "real": {
+   "start": 49.322,
+   "end": 52.736,
+   "text": "ក្រៅពីប្រាសាទអង្គរវត្ត នៅមានប្រាសាទបុរាណជាច្រើនទៀត។"
+  }
+ },
+ "12": {
+  "file": "Voice_folder/female old 2.wav",
+  "start": 1.0,
+  "fits": {
+   "old woman": 0.05,
+   "mature woman": 0.6
+  },
+  "hz": 198,
+  "real": {
+   "start": 50.24,
+   "end": 53.89,
+   "text": "ក្រៅពីប្រាសាទអង្គរវត្ត នៅមានប្រាសាទបុរាណជាច្រើនទៀត។"
+  }
+ },
+ "13": {
+  "file": "Voice_folder/male deep 2.wav",
+  "start": 1.0,
+  "fits": {
+   "mature man": 0,
+   "old man": 0.5
+  },
+  "hz": 102,
+  "real": {
+   "start": 49.18,
+   "end": 52.631,
+   "text": "ក្រៅពីប្រាសាទអង្គរវត្ត នៅមានប្រាសាទបុរាណជាច្រើនទៀត។"
+  }
+ },
+ "14": {
+  "file": "Voice_folder/male deep 3.wav",
+  "start": 1.0,
+  "fits": {
+   "mature man": 0,
+   "young man": 0.4
+  },
+  "hz": 125,
+  "real": {
+   "start": 49.35,
+   "end": 52.9,
+   "text": "ក្រៅពីប្រាសាទអង្គរវត្ត នៅមានប្រាសាទបុរាណជាច្រើនទៀត។"
+  }
+ },
+ "15": {
+  "file": "Voice_folder/male old 1.wav",
+  "start": 1.0,
+  "fits": {
+   "old man": 0
+  },
+  "hz": 108,
+  "real": {
+   "start": 49.19,
+   "end": 52.641,
+   "text": "ក្រៅពីប្រាសាទអង្គរវត្ត នៅមានប្រាសាទបុរាណជាច្រើនទៀត។"
+  }
+ },
+ "16": {
+  "file": "Voice_folder/male sharp 2.wav",
+  "start": 1.0,
+  "fits": {
+   "young man": 0,
+   "mature man": 0.2,
+   "teen boy": 0.3
+  },
+  "hz": 136,
+  "real": {
+   "start": 49.162,
+   "end": 52.613,
+   "text": "ក្រៅពីប្រាសាទអង្គរវត្ត នៅមានប្រាសាទបុរាណជាច្រើនទៀត។"
+  }
+ },
+ "17": {
+  "file": "Voice_folder/male sharp.wav",
+  "start": 1.0,
+  "fits": {
+   "young man": 0,
+   "mature man": 0.2,
+   "teen boy": 0.4
+  },
+  "hz": 126,
+  "real": {
+   "start": 49.205,
+   "end": 52.658,
+   "text": "ក្រៅពីប្រាសាទអង្គរវត្ត នៅមានប្រាសាទបុរាណជាច្រើនទៀត។"
+  }
+ },
+ "18": {
+  "file": "Voice_folder/male small sound.wav",
+  "start": 1.0,
+  "fits": {
+   "young man": 0.4,
+   "teen boy": 0.4,
+   "old man": 0.5
+  },
+  "hz": 126,
+  "real": {
+   "start": 49.375,
+   "end": 52.778,
+   "text": "ក្រៅពីប្រាសាទអង្គរវត្ត នៅមានប្រាសាទបុរាណជាច្រើនទៀត។"
+  }
+ },
+ "19": {
+  "file": "Voice_folder/young_woman/12d MAIN GIRL.wav",
+  "start": 0,
+  "end": 4.8,
+  "text": "សូមអង្វរបង... កុំទៅណា... កុំទុកអូនចោល!",
+  "whole": true,
+  "gain": 1.6,
+  "fits": {},
+  "hz": 309,
+  "note": "main girl, approved by the user 2026-12-24; made from voice 1, so voice 1 is not used beside her"
+ },
+ "anime_female_main": {
+  "file": "locked_voices/anime/refs/female_main.wav",
+  "start": 0,
+  "end": 8.31,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 265
+ },
+ "anime_female_teen": {
+  "file": "locked_voices/anime/refs/female_teen.wav",
+  "start": 0,
+  "end": 9.18,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 323
+ },
+ "anime_female_villain": {
+  "file": "locked_voices/anime/refs/female_villain.wav",
+  "start": 0,
+  "end": 7.45,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 194
+ },
+ "anime_female_young": {
+  "file": "locked_voices/anime/refs/female_young.wav",
+  "start": 0,
+  "end": 9.13,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 330
+ },
+ "anime_kid": {
+  "file": "locked_voices/anime/refs/kid.wav",
+  "start": 0,
+  "end": 8.3,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 265
+ },
+ "anime_male_bg": {
+  "file": "locked_voices/anime/refs/male_bg.wav",
+  "start": 0,
+  "end": 8.86,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 163
+ },
+ "anime_male_king": {
+  "file": "locked_voices/anime/refs/male_king.wav",
+  "start": 0,
+  "end": 9.1,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 101
+ },
+ "anime_male_main": {
+  "file": "locked_voices/anime/refs/male_main.wav",
+  "start": 0,
+  "end": 9.09,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 104
+ },
+ "anime_male_master": {
+  "file": "locked_voices/anime/refs/male_master.wav",
+  "start": 0,
+  "end": 9.09,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 111
+ },
+ "anime_male_villain": {
+  "file": "locked_voices/anime/refs/male_villain.wav",
+  "start": 0,
+  "end": 9.05,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 101
+ },
+ "anime_old_woman": {
+  "file": "locked_voices/anime/refs/old_woman.wav",
+  "start": 0,
+  "end": 8.54,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 160
+ },
+ "anime_female_bg1": {
+  "file": "locked_voices/anime/refs/female_bg1.wav",
+  "start": 0,
+  "end": 8.95,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 246
+ },
+ "anime_female_bg2": {
+  "file": "locked_voices/anime/refs/female_bg2.wav",
+  "start": 0,
+  "end": 6.92,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 210
+ },
+ "anime_female_quiet": {
+  "file": "locked_voices/anime/refs/female_quiet.wav",
+  "start": 0,
+  "end": 7.15,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 187
+ },
+ "anime_male_grandpa": {
+  "file": "locked_voices/anime/refs/male_grandpa.wav",
+  "start": 0,
+  "end": 7.05,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 106
+ },
+ "anime_male_extra": {
+  "file": "locked_voices/anime/refs/male_extra.wav",
+  "start": 0,
+  "end": 8.52,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 127
+ },
+ "anime_male_friend": {
+  "file": "locked_voices/anime/refs/male_friend.wav",
+  "start": 0,
+  "end": 9.06,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 126
+ },
+ "anime_female_auntie": {
+  "file": "locked_voices/anime/refs/female_auntie.wav",
+  "start": 0,
+  "end": 7.18,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 219
+ },
+ "anime_female_mom": {
+  "file": "locked_voices/anime/refs/female_mom.wav",
+  "start": 0,
+  "end": 7.28,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 190
+ },
+ "anime_male_fat": {
+  "file": "locked_voices/anime/refs/male_fat.wav",
+  "start": 0,
+  "end": 9.62,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 103
+ },
+ "anime_female_grandma": {
+  "file": "locked_voices/anime/refs/female_grandma.wav",
+  "start": 0,
+  "end": 7.99,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 158
+ },
+ "anime_kid2": {
+  "file": "locked_voices/anime/refs/kid2.wav",
+  "start": 0,
+  "end": 8.9,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 312
+ },
+ "anime_male_oldvillain": {
+  "file": "locked_voices/anime/refs/male_oldvillain.wav",
+  "start": 0,
+  "end": 9.61,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 108
+ },
+ "anime_female_sidevillain": {
+  "file": "locked_voices/anime/refs/female_sidevillain.wav",
+  "start": 0,
+  "end": 8.91,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 258
+ },
+ "anime_male_sidevillain": {
+  "file": "locked_voices/anime/refs/male_sidevillain.wav",
+  "start": 0,
+  "end": 8.67,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 123
+ },
+ "anime_female_silent": {
+  "file": "locked_voices/anime/refs/female_silent.wav",
+  "start": 0,
+  "end": 9.41,
+  "whole": true,
+  "text": "",
+  "set": "chinese anime",
+  "fits": {},
+  "hz": 209
+ }
+}

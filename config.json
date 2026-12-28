@@ -1,0 +1,49 @@
+{
+  "python": "E:/claude_khmer_dub/.venv/Scripts/python.exe",
+  "venv_python_version": "3.11.9",
+  "torch": "2.5.1+cu124",
+  "ffmpeg": "E:/DOC dowload/ffmpeg-9.1-essentials_build/ffmpeg-9.1-essentials_build/bin/ffmpeg.exe (on PATH)",
+  "gpu": "RTX 3050 4 GB (about 2.2-3.2 GB free with desktop apps open)",
+  "separation": {
+    "tool": "demucs",
+    "model": "htdemucs",
+    "args": "--two-stems vocals --segment 7 -d cuda"
+  },
+  "asr": {
+    "tool": "faster-whisper",
+    "model": "medium",
+    "compute_type": "int8_float16",
+    "note": "set PATH to include .venv/Lib/site-packages/torch/lib so ctranslate2 finds cuDNN"
+  },
+  "khmer_asr_check": {
+    "model": "seanghay/whisper-small-khmer-v2",
+    "script": "scripts/judges.py, scripts/score.py",
+    "note": "rough CER only; use to compare versions and flag weak lines",
+    "fast_copy": "models/khmer_asr_ct2, made by scripts/make_fast_asr.py"
+  },
+  "diarization": {
+    "tool": "CAM++ embeddings (funasr/campplus, shipped with Seed-VC) + agglomerative clustering + pitch",
+    "note": "pyannote needs a gated HF token; on drama audio clusters over-split, so assign speakers by story + frames"
+  },
+  "pipeline": [
+    "scripts/prep.py",
+    "(Claude writes script.json)",
+    "scripts/auto_dub.py -> worker_vox.py + worker_judge.py + mixer.py",
+    "scripts/check_final.py"
+  ],
+  "tts": {
+    "model": "openbmb/VoxCPM2 (models/VoxCPM2, 4-bit copy models/VoxCPM2-4bit.pt)",
+    "venv": ".venv-omni + tools/voxcpm",
+    "license": "Apache-2.0",
+    "peak_gpu_gb": 3.0
+  },
+  "emotion_reference": {
+    "tool": "Seed-VC 44.1 kHz f0 model (scripts/vc44.py)",
+    "license": "GPL-3.0 code",
+    "peak_gpu_gb": 2.6
+  },
+  "emotion_meter": "audeering wav2vec2 dim (models/emotion_dim), CC-BY-NC-SA, measuring only",
+  "voices": "voices_map.json -> Voice_folder",
+  "fast_dir": "",
+  "profile": "auto"
+}

@@ -1,0 +1,25 @@
+# Only the project's own code, settings and guides go online. Everything is ignored first, then allowed by name.
+/*
+!/.gitignore
+!/scripts/
+!/characters/
+!/work_tests/
+!/SKILL.md
+!/NEW_CHAT_PROMPT.md
+!/START_HERE_OLD_LAPTOP.md
+!/config.json
+!/voices_map.json
+!/voice_presets.json
+!/requirements.lock.txt
+!/requirements.voice.txt
+!/setup_new_pc.ps1
+# test folder: only the small programs
+/work_tests/*
+!/work_tests/*.py
+!/work_tests/anime/
+/work_tests/anime/*
+!/work_tests/anime/*.py
+__pycache__/
+*.pyc
+*.log
+# Not here on purpose: films, finished videos, voice recordings, AI models, installed programs
