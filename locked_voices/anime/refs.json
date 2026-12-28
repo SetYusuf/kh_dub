@@ -1,0 +1,210 @@
+{
+ "female_main": {
+  "source": "female_main",
+  "size": 0,
+  "cut": [
+   7.81,
+   15.91
+  ]
+ },
+ "female_teen": {
+  "source": "female_teen",
+  "size": 0,
+  "cut": [
+   34.94,
+   43.91
+  ]
+ },
+ "female_villain": {
+  "source": "female_villain",
+  "size": 0,
+  "cut": [
+   9.09,
+   16.33
+  ]
+ },
+ "female_young": {
+  "source": "female_young",
+  "size": 0,
+  "cut": [
+   0.14,
+   9.06
+  ]
+ },
+ "kid": {
+  "source": "kid",
+  "size": 0,
+  "cut": [
+   17.63,
+   25.72
+  ]
+ },
+ "male_bg": {
+  "source": "male_bg",
+  "size": 0,
+  "cut": [
+   14.84,
+   23.49
+  ]
+ },
+ "male_king": {
+  "source": "male_king",
+  "size": 0,
+  "cut": [
+   15.78,
+   24.67
+  ]
+ },
+ "male_main": {
+  "source": "male_main",
+  "size": 0,
+  "cut": [
+   33.4,
+   42.28
+  ]
+ },
+ "male_master": {
+  "source": "male_master",
+  "size": 0,
+  "cut": [
+   17.96,
+   26.84
+  ]
+ },
+ "male_villain": {
+  "source": "male_villain",
+  "size": 0,
+  "cut": [
+   13.99,
+   22.83
+  ]
+ },
+ "old_woman": {
+  "source": "old_woman",
+  "size": 0,
+  "cut": [
+   8.24,
+   16.57
+  ]
+ },
+ "female_bg1": {
+  "source": "female_main",
+  "size": -1.3,
+  "cut": [
+   7.81,
+   15.91
+  ]
+ },
+ "female_bg2": {
+  "source": "female_villain",
+  "size": 1.3,
+  "cut": [
+   9.09,
+   16.33
+  ]
+ },
+ "female_quiet": {
+  "source": "female_quiet",
+  "size": 0,
+  "cut": [
+   14.1,
+   21.03
+  ]
+ },
+ "male_grandpa": {
+  "source": "male_grandpa",
+  "size": 0,
+  "cut": [
+   35.57,
+   42.4
+  ]
+ },
+ "male_extra": {
+  "source": "male_extra",
+  "size": 0,
+  "cut": [
+   15.38,
+   23.68
+  ]
+ },
+ "male_friend": {
+  "source": "male_friend",
+  "size": 0,
+  "cut": [
+   33.49,
+   42.33
+  ]
+ },
+ "female_auntie": {
+  "source": "female_auntie",
+  "size": 0,
+  "cut": [
+   38.62,
+   45.58
+  ]
+ },
+ "female_mom": {
+  "source": "female_mom",
+  "size": 0,
+  "cut": [
+   74.44,
+   81.62
+  ]
+ },
+ "male_fat": {
+  "source": "male_fat",
+  "size": 0,
+  "cut": [
+   14.28,
+   23.68
+  ]
+ },
+ "female_grandma": {
+  "source": "female_grandma",
+  "size": 0,
+  "cut": [
+   7.43,
+   15.2
+  ]
+ },
+ "kid2": {
+  "source": "kid2",
+  "size": 0,
+  "cut": [
+   15.68,
+   24.36
+  ]
+ },
+ "male_oldvillain": {
+  "source": "male_oldvillain",
+  "size": 0,
+  "cut": [
+   14.29,
+   23.68
+  ]
+ },
+ "female_sidevillain": {
+  "source": "female_sidevillain",
+  "size": 0,
+  "cut": [
+   15.67,
+   24.36
+  ]
+ },
+ "male_sidevillain": {
+  "source": "male_sidevillain",
+  "size": 0,
+  "cut": [
+   2.27,
+   10.72
+  ]
+ },
+ "female_silent": {
+  "source": "female_silent",
+  "size": 0,
+  "cut": [
+   0.14,
+   9.33
+  ]
+ }
+}
