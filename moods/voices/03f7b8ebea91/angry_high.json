@@ -1,0 +1,17 @@
+{
+ "src": [
+  "moods/raw/woman_angry_high_5.wav",
+  "moods/raw/woman_angry_high_1.wav"
+ ],
+ "clips": [
+  {
+   "p": "moods/voices/03f7b8ebea91/angry_high_0.wav",
+   "km": "ចេញទៅឲ្យឆ្ងាយ! ខ្ញុំមិនចង់ឃើញមុខឯងទៀតទេ!"
+  },
+  {
+   "p": "moods/voices/03f7b8ebea91/angry_high_1.wav",
+   "km": "ចេញទៅឲ្យឆ្ងាយ! ខ្ញុំមិនចង់ឃើញមុខឯងទៀតទេ!"
+  }
+ ],
+ "semi": 2.25
+}

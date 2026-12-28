@@ -1,0 +1,17 @@
+{
+ "src": [
+  "moods/raw/woman_amazed_medium_4.wav",
+  "moods/raw/woman_amazed_medium_1.wav"
+ ],
+ "clips": [
+  {
+   "p": "moods/voices/03f7b8ebea91/amazed_medium_0.wav",
+   "km": "អូយ! មែនឬ? ខ្ញុំមិននឹកស្មានសោះ! វាកើតឡើងមែន!"
+  },
+  {
+   "p": "moods/voices/03f7b8ebea91/amazed_medium_1.wav",
+   "km": "អូយ! មែនឬ? ខ្ញុំមិននឹកស្មានសោះ! វាកើតឡើងមែន!"
+  }
+ ],
+ "semi": 2.5
+}

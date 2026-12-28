@@ -1,0 +1,16 @@
+{
+ "src": [
+  "moods/raw/man_worried_low_3.wav",
+  "moods/raw/man_worried_low_1.wav"
+ ],
+ "clips": [
+  {
+   "p": "moods/voices/c64897b60471/worried_low_0.wav",
+   "km": "ម៉ោងប៉ុន្មានហើយ? ខ្ញុំបារម្ភណាស់ កុំទៅណាឆ្ងាយអី។"
+  },
+  {
+   "p": "moods/voices/c64897b60471/worried_low_1.wav",
+   "km": "ម៉ោងប៉ុន្មានហើយ? ខ្ញុំបារម្ភណាស់ កុំទៅណាឆ្ងាយអី។"
+  }
+ ]
+}

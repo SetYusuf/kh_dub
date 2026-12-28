@@ -1,0 +1,17 @@
+{
+ "src": [
+  "moods/raw/woman_warm_medium_3.wav",
+  "moods/raw/woman_warm_medium_4.wav"
+ ],
+ "clips": [
+  {
+   "p": "moods/voices/03f7b8ebea91/warm_medium_0.wav",
+   "km": "មកនេះកូន អង្គុយជិតខ្ញុំមក។ កុំបារម្ភអី ខ្ញុំនៅទីនេះហើយ។"
+  },
+  {
+   "p": "moods/voices/03f7b8ebea91/warm_medium_1.wav",
+   "km": "មកនេះកូន អង្គុយជិតខ្ញុំមក។ កុំបារម្ភអី ខ្ញុំនៅទីនេះហើយ។"
+  }
+ ],
+ "semi": 0
+}

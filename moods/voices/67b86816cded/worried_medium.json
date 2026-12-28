@@ -1,0 +1,17 @@
+{
+ "src": [
+  "moods/raw/woman_worried_medium_1.wav",
+  "moods/raw/woman_worried_medium_3.wav"
+ ],
+ "clips": [
+  {
+   "p": "moods/voices/67b86816cded/worried_medium_0.wav",
+   "km": "ម៉ោងប៉ុន្មានហើយ? ខ្ញុំបារម្ភណាស់ កុំទៅណាឆ្ងាយអី។"
+  },
+  {
+   "p": "moods/voices/67b86816cded/worried_medium_1.wav",
+   "km": "ម៉ោងប៉ុន្មានហើយ? ខ្ញុំបារម្ភណាស់ កុំទៅណាឆ្ងាយអី។"
+  }
+ ],
+ "semi": 0.3
+}

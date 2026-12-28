@@ -1,0 +1,17 @@
+{
+ "src": [
+  "moods/raw/woman_happy_medium_3.wav",
+  "moods/raw/woman_happy_medium_4.wav"
+ ],
+ "clips": [
+  {
+   "p": "moods/voices/03f7b8ebea91/happy_medium_0.wav",
+   "km": "អស្ចារ្យណាស់! យើងធ្វើបានហើយ! មើលនែ ខ្ញុំសប្បាយចិត្តណាស់!"
+  },
+  {
+   "p": "moods/voices/03f7b8ebea91/happy_medium_1.wav",
+   "km": "អស្ចារ្យណាស់! យើងធ្វើបានហើយ! មើលនែ ខ្ញុំសប្បាយចិត្តណាស់!"
+  }
+ ],
+ "semi": 2
+}

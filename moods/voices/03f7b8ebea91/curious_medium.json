@@ -1,0 +1,17 @@
+{
+ "src": [
+  "moods/raw/woman_curious_medium_4.wav",
+  "moods/raw/woman_curious_medium_3.wav"
+ ],
+ "clips": [
+  {
+   "p": "moods/voices/03f7b8ebea91/curious_medium_0.wav",
+   "km": "នេះជាអ្វីហ្នឹង? ម៉េចក៏វាធំម្ល៉េះ? ប្រាប់ខ្ញុំមើល!"
+  },
+  {
+   "p": "moods/voices/03f7b8ebea91/curious_medium_1.wav",
+   "km": "នេះជាអ្វីហ្នឹង? ម៉េចក៏វាធំម្ល៉េះ? ប្រាប់ខ្ញុំមើល!"
+  }
+ ],
+ "semi": 1.5
+}

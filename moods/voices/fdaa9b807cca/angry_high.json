@@ -1,0 +1,16 @@
+{
+ "src": [
+  "moods/raw/old_man_angry_high_0.wav",
+  "moods/raw/old_man_angry_high_2.wav"
+ ],
+ "clips": [
+  {
+   "p": "moods/voices/fdaa9b807cca/angry_high_0.wav",
+   "km": "ចេញទៅឲ្យឆ្ងាយ! ខ្ញុំមិនចង់ឃើញមុខឯងទៀតទេ!"
+  },
+  {
+   "p": "moods/voices/fdaa9b807cca/angry_high_1.wav",
+   "km": "ចេញទៅឲ្យឆ្ងាយ! ខ្ញុំមិនចង់ឃើញមុខឯងទៀតទេ!"
+  }
+ ]
+}

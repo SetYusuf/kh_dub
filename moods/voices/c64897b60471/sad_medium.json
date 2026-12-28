@@ -1,0 +1,16 @@
+{
+ "src": [
+  "moods/raw/man_sad_medium_0.wav",
+  "moods/raw/man_sad_medium_1.wav"
+ ],
+ "clips": [
+  {
+   "p": "moods/voices/c64897b60471/sad_medium_0.wav",
+   "km": "ខ្ញុំនឹកម៉ែណាស់។ ហេតុអីក៏ម៉ែទៅចោលខ្ញុំ? ខ្ញុំឈឺចាប់ណាស់។"
+  },
+  {
+   "p": "moods/voices/c64897b60471/sad_medium_1.wav",
+   "km": "ខ្ញុំនឹកម៉ែណាស់។ ហេតុអីក៏ម៉ែទៅចោលខ្ញុំ? ខ្ញុំឈឺចាប់ណាស់។"
+  }
+ ]
+}

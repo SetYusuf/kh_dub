@@ -1,0 +1,1104 @@
+{
+ "man_sad": [
+  {
+   "p": "moods/talk/man_sad_0.wav",
+   "km": "បងអរគុណមែនទែនដោយសារ",
+   "ar": 0.408,
+   "val": 0.37,
+   "f0": 111,
+   "src": "seanghay_013857.wav"
+  },
+  {
+   "p": "moods/talk/man_sad_1.wav",
+   "km": "ប្រសិនជាយើងសម្លេងនេះម៉េចសម្លេងនោះម៉េច",
+   "ar": 0.432,
+   "val": 0.346,
+   "f0": 113,
+   "src": "seanghay_013196.wav"
+  },
+  {
+   "p": "moods/talk/man_sad_2.wav",
+   "km": "ហើយអារម្មណ៍ទៅលើការសិក្សាក៏នឹងធ្លាក់ចុះបន្តិចម្តងៗ",
+   "ar": 0.456,
+   "val": 0.362,
+   "f0": 117,
+   "src": "seanghay_006829.wav"
+  },
+  {
+   "p": "moods/talk/man_sad_3.wav",
+   "km": "ភ្នំភ្លើងនៅមានថ្ងៃដែលយើងអត់ដឹងថាវាផ្ទុះហាបង",
+   "ar": 0.415,
+   "val": 0.36,
+   "f0": 123,
+   "src": "seanghay_003071.wav"
+  },
+  {
+   "p": "moods/talk/man_sad_4.wav",
+   "km": "ខ្ញុំធ្វើបានល្អមែនទែន",
+   "ar": 0.346,
+   "val": 0.388,
+   "f0": 152,
+   "src": "seanghay_011781.wav"
+  }
+ ],
+ "man_angry": [
+  {
+   "p": "moods/talk/man_angry_0.wav",
+   "km": "អញ្ចឹងថ្ងៃនេះយើងមកជីកកកាយពីរឿងរបស់ម្នាក់ៗ",
+   "ar": 0.702,
+   "val": 0.266,
+   "f0": 122,
+   "src": "seanghay_001851.wav"
+  },
+  {
+   "p": "moods/talk/man_angry_1.wav",
+   "km": "គេអ្នកក្រោយៗទៅអូសកុំហៅពួកហ្នឹងមកអត់កើតទេ",
+   "ar": 0.651,
+   "val": 0.387,
+   "f0": 163,
+   "src": "seanghay_008073.wav"
+  },
+  {
+   "p": "moods/talk/man_angry_2.wav",
+   "km": "តើរឿងហ្នឹងនឹងទៅជាអីបាទ!",
+   "ar": 0.643,
+   "val": 0.498,
+   "f0": 138,
+   "src": "seanghay_009049.wav"
+  },
+  {
+   "p": "moods/talk/man_angry_3.wav",
+   "km": "ហេតុអីបានជាទឹកមួយកំសៀវនេះវាពុះខ្លាំង",
+   "ar": 0.655,
+   "val": 0.393,
+   "f0": 154,
+   "src": "seanghay_004322.wav"
+  },
+  {
+   "p": "moods/talk/man_angry_4.wav",
+   "km": "បទអ្នកណាក៏ដោយគឺអោយវានៅក្នុងចម្រៀង",
+   "ar": 0.601,
+   "val": 0.423,
+   "f0": 126,
+   "src": "seanghay_013024.wav"
+  }
+ ],
+ "man_scared": [
+  {
+   "p": "moods/talk/man_scared_0.wav",
+   "km": "ខាងណាក៏ដោយខាងណីក៏ដោយព្រោះបងស្គាល់ទាំងសងខាង",
+   "ar": 0.634,
+   "val": 0.504,
+   "f0": 110,
+   "src": "seanghay_002804.wav"
+  },
+  {
+   "p": "moods/talk/man_scared_1.wav",
+   "km": "វាអត់ដូចដែលថាព្រៀបទៅចង្វាក់ផ្សេងៗ",
+   "ar": 0.592,
+   "val": 0.35,
+   "f0": 105,
+   "src": "seanghay_009983.wav"
+  },
+  {
+   "p": "moods/talk/man_scared_2.wav",
+   "km": "គាត់ស្រលាញ់គាត់អោយតម្លៃវិស័យហ្នឹងណាស់",
+   "ar": 0.673,
+   "val": 0.41,
+   "f0": 127,
+   "src": "seanghay_004193.wav"
+  },
+  {
+   "p": "moods/talk/man_scared_3.wav",
+   "km": "តើរឿងហ្នឹងតើចោរហ្នឹងនឹងទៅជាអី",
+   "ar": 0.669,
+   "val": 0.575,
+   "f0": 158,
+   "src": "seanghay_003508.wav"
+  },
+  {
+   "p": "moods/talk/man_scared_4.wav",
+   "km": "វាធ្វើឱ្យយើងសួរខ្លួនឯងម្ដងទៀតតើរឿងហ្នឹងវាល្អពិតមែនអត់?",
+   "ar": 0.56,
+   "val": 0.383,
+   "f0": 154,
+   "src": "seanghay_013663.wav"
+  }
+ ],
+ "man_warm": [
+  {
+   "p": "moods/talk/man_warm_0.wav",
+   "km": "នេះគឺជាអ្វីមួយដែលម៉ាក់ប៉ាខ្ញុំបង្រៀនមកពីក្មេង",
+   "ar": 0.526,
+   "val": 0.694,
+   "f0": 119,
+   "src": "seanghay_011868.wav"
+  },
+  {
+   "p": "moods/talk/man_warm_1.wav",
+   "km": "នៅពេលដែលខ្ញុំរាប់អានអ្នកណាជាបងឬក៏ជាប្អូន",
+   "ar": 0.51,
+   "val": 0.616,
+   "f0": 121,
+   "src": "seanghay_003008.wav"
+  },
+  {
+   "p": "moods/talk/man_warm_2.wav",
+   "km": "ហ្នឹងបានគេហៅថាជាខ្លួនឯង",
+   "ar": 0.493,
+   "val": 0.601,
+   "f0": 112,
+   "src": "seanghay_009418.wav"
+  },
+  {
+   "p": "moods/talk/man_warm_3.wav",
+   "km": "ព្រោះតាមដែលស្ដាប់អូនឯងនិយាយមកគឺ",
+   "ar": 0.493,
+   "val": 0.645,
+   "f0": 112,
+   "src": "seanghay_007159.wav"
+  },
+  {
+   "p": "moods/talk/man_warm_4.wav",
+   "km": "ឬក៏ធំជាងគេឬក៏អីហ្នឹងគឺនៅលើសមត្ថភាពរបស់យើង",
+   "ar": 0.543,
+   "val": 0.622,
+   "f0": 133,
+   "src": "seanghay_002736.wav"
+  }
+ ],
+ "man_worried": [
+  {
+   "p": "moods/talk/man_worried_0.wav",
+   "km": "តែយើងអត់ដឹងថាយើងត្រូវជាមួយហ្នឹងអត់",
+   "ar": 0.561,
+   "val": 0.438,
+   "f0": 100,
+   "src": "seanghay_002072.wav"
+  },
+  {
+   "p": "moods/talk/man_worried_1.wav",
+   "km": "ប្រាប់ពីបញ្ហារបស់ខ្ញុំដែលហេតុអីបានខ្ញុំ",
+   "ar": 0.53,
+   "val": 0.474,
+   "f0": 138,
+   "src": "seanghay_008848.wav"
+  },
+  {
+   "p": "moods/talk/man_worried_2.wav",
+   "km": "ហើយបើសិនជាមែនទែនទៅអ្វីដែលធ្វើឲ្យយើងអត់ខឹង",
+   "ar": 0.519,
+   "val": 0.44,
+   "f0": 137,
+   "src": "seanghay_008479.wav"
+  },
+  {
+   "p": "moods/talk/man_worried_3.wav",
+   "km": "ព្រោះអីពេលខ្លះទៅបងក៏អត់ដឹងរឿងមួយចំនួនដែរ",
+   "ar": 0.517,
+   "val": 0.425,
+   "f0": 120,
+   "src": "seanghay_011800.wav"
+  },
+  {
+   "p": "moods/talk/man_worried_4.wav",
+   "km": "នេះគឺជាអ្វីដែលព្រះបង្រៀនគាត់",
+   "ar": 0.546,
+   "val": 0.485,
+   "f0": 126,
+   "src": "seanghay_008162.wav"
+  }
+ ],
+ "man_happy": [
+  {
+   "p": "moods/talk/man_happy_0.wav",
+   "km": "អោយវាកុំធម្មតា",
+   "ar": 0.661,
+   "val": 0.732,
+   "f0": 139,
+   "src": "seanghay_001827.wav"
+  },
+  {
+   "p": "moods/talk/man_happy_1.wav",
+   "km": "ព្រោះអីបងជឿជាក់ទៅលើការចែករំលែកបទពិសោធន៍",
+   "ar": 0.604,
+   "val": 0.685,
+   "f0": 107,
+   "src": "seanghay_014738.wav"
+  },
+  {
+   "p": "moods/talk/man_happy_2.wav",
+   "km": "ដែលអូនឯងនឹងវាយតម្លៃតាមហ្នឹង",
+   "ar": 0.63,
+   "val": 0.705,
+   "f0": 129,
+   "src": "seanghay_001223.wav"
+  },
+  {
+   "p": "moods/talk/man_happy_3.wav",
+   "km": "ព្រោះអូនឯងដឹងថាខ្លួនឯងអាចធ្វើបានប៉ុណ្ណេះ",
+   "ar": 0.655,
+   "val": 0.669,
+   "f0": 136,
+   "src": "seanghay_012437.wav"
+  },
+  {
+   "p": "moods/talk/man_happy_4.wav",
+   "km": "សប្បាយជាមួយហ្នឹងញើសឈាមគេដែលចោរលួច",
+   "ar": 0.538,
+   "val": 0.687,
+   "f0": 137,
+   "src": "seanghay_008928.wav"
+  }
+ ],
+ "man_shout": [
+  {
+   "p": "moods/talk/man_shout_0.wav",
+   "km": "ប៉ុន្ដែពេលដែលបងបានធ្វើអញ្ចឹងហើយ",
+   "ar": 0.73,
+   "val": 0.57,
+   "f0": 151,
+   "src": "seanghay_003544.wav"
+  },
+  {
+   "p": "moods/talk/man_shout_1.wav",
+   "km": "បងចង់អោយគាត់ចេះអាហ្នឹងហើយដែលយើងអត់ដែលរំពឹងថាវានឹងបាន",
+   "ar": 0.721,
+   "val": 0.419,
+   "f0": 122,
+   "src": "seanghay_006246.wav"
+  },
+  {
+   "p": "moods/talk/man_shout_2.wav",
+   "km": "អត់ទេ!មិនតិចជាងបងទេព្រោះបងម្នាក់ឯង",
+   "ar": 0.691,
+   "val": 0.654,
+   "f0": 135,
+   "src": "seanghay_010857.wav"
+  },
+  {
+   "p": "moods/talk/man_shout_3.wav",
+   "km": "ចឹងបានថាមួយថ្ងៃបើគាត់មិនបានលក់ដូរទេគាត់ឈឺ",
+   "ar": 0.657,
+   "val": 0.567,
+   "f0": 152,
+   "src": "seanghay_006537.wav"
+  },
+  {
+   "p": "moods/talk/man_shout_4.wav",
+   "km": "ចឹងបានថាខ្ញុំអត់ពេញចិត្តជាមួយនឹងការងារខ្ញុំ",
+   "ar": 0.597,
+   "val": 0.477,
+   "f0": 162,
+   "src": "seanghay_004974.wav"
+  }
+ ],
+ "man_amazed": [
+  {
+   "p": "moods/talk/man_amazed_0.wav",
+   "km": "ប៉ុន្តែបងដឹងអារម្មណ៍មួយចង់អោយពួកគាត់ស្រណុក",
+   "ar": 0.64,
+   "val": 0.586,
+   "f0": 143,
+   "src": "seanghay_009015.wav"
+  },
+  {
+   "p": "moods/talk/man_amazed_1.wav",
+   "km": "ម៉ាក់ខ្ញុំគាត់ចង់ឃើញខ្ញុំហ៎ហ្អែងទៅរៀនពេទ្យ",
+   "ar": 0.662,
+   "val": 0.536,
+   "f0": 143,
+   "src": "seanghay_006423.wav"
+  },
+  {
+   "p": "moods/talk/man_amazed_2.wav",
+   "km": "បងគិតអញ្ចឹងអាហ្នឹង",
+   "ar": 0.696,
+   "val": 0.63,
+   "f0": 152,
+   "src": "seanghay_013706.wav"
+  },
+  {
+   "p": "moods/talk/man_amazed_3.wav",
+   "km": "អញ្ចឹងអ្នកផ្សេងស្តាប់យើងបានទៅក៏ទទួលបានអាហ្នឹងអញ្ចឹងដែរ",
+   "ar": 0.644,
+   "val": 0.591,
+   "f0": 126,
+   "src": "seanghay_000515.wav"
+  },
+  {
+   "p": "moods/talk/man_amazed_4.wav",
+   "km": "គឺបងពេលដែលបងពិបាកចិត្តគឺបងឈ្ងោកម៉ង",
+   "ar": 0.673,
+   "val": 0.62,
+   "f0": 126,
+   "src": "seanghay_008785.wav"
+  }
+ ],
+ "man_curious": [
+  {
+   "p": "moods/talk/man_curious_0.wav",
+   "km": "ខ្ញុំអត់មានអីដែលត្រូវមើលជីវិតខ្លួនឯងហើយមើលជីវិតគេទេ",
+   "ar": 0.576,
+   "val": 0.522,
+   "f0": 138,
+   "src": "seanghay_000500.wav"
+  },
+  {
+   "p": "moods/talk/man_curious_1.wav",
+   "km": "ប៉ុន្តែបងធ្វើវាអត់បានយល់ហ្អេ?",
+   "ar": 0.541,
+   "val": 0.493,
+   "f0": 126,
+   "src": "seanghay_003167.wav"
+  },
+  {
+   "p": "moods/talk/man_curious_2.wav",
+   "km": "ខ្ញុំអត់ទុកចាំយូរទេខ្ញុំអត់ចាំរឿងអីទាំងអស់",
+   "ar": 0.594,
+   "val": 0.567,
+   "f0": 128,
+   "src": "seanghay_010160.wav"
+  },
+  {
+   "p": "moods/talk/man_curious_3.wav",
+   "km": "ហេតុអីបានចាំល្បីបានចាំបុគ្គលល្បី",
+   "ar": 0.596,
+   "val": 0.574,
+   "f0": 152,
+   "src": "seanghay_008144.wav"
+  },
+  {
+   "p": "moods/talk/man_curious_4.wav",
+   "km": "ហើយធ្វើមិចចុះយូរហើយមិនអោយ",
+   "ar": 0.569,
+   "val": 0.604,
+   "f0": 142,
+   "src": "seanghay_007232.wav"
+  }
+ ],
+ "man_calm": [
+  {
+   "p": "moods/talk/man_calm_0.wav",
+   "km": "អញ្ចឹងវាជាគេហៅថាហេតុផលមួយ",
+   "ar": 0.431,
+   "val": 0.607,
+   "f0": 140,
+   "src": "seanghay_011381.wav"
+  },
+  {
+   "p": "moods/talk/man_calm_1.wav",
+   "km": "បងប្រាប់ហើយថាបងអត់ឆែកទេ",
+   "ar": 0.452,
+   "val": 0.479,
+   "f0": 145,
+   "src": "seanghay_012980.wav"
+  },
+  {
+   "p": "moods/talk/man_calm_2.wav",
+   "km": "ហើយវណ្ណដាបានឃើញហើយនៅតាមផ្លូវមកហ្នឹងគឺយើងឃើញទេសភាពព្រៃ",
+   "ar": 0.431,
+   "val": 0.545,
+   "f0": 95,
+   "src": "seanghay_003537.wav"
+  },
+  {
+   "p": "moods/talk/man_calm_3.wav",
+   "km": "វាមានវាប្រៀបដូចជាល្បុកតោចឹង",
+   "ar": 0.503,
+   "val": 0.458,
+   "f0": 127,
+   "src": "seanghay_000788.wav"
+  },
+  {
+   "p": "moods/talk/man_calm_4.wav",
+   "km": "ប៉ុន្តែយើងទាយអត់ដឹងទេរឿងហ្នឹងមកសុខៗវាមកយើងទាយអត់ដឹងទេ",
+   "ar": 0.484,
+   "val": 0.483,
+   "f0": 160,
+   "src": "seanghay_010376.wav"
+  }
+ ],
+ "woman_sad": [
+  {
+   "p": "moods/talk/woman_sad_0.wav",
+   "km": "បងហ្អាស្តាប់ទៅវាដូចអត់ពាក់ពាន់គ្នាម៉ងហា",
+   "ar": 0.402,
+   "val": 0.38,
+   "f0": 223,
+   "src": "seanghay_005008.wav"
+  },
+  {
+   "p": "moods/talk/woman_sad_1.wav",
+   "km": "បងហ្អាស្តាប់ទៅវាដូចអត់ពាក់ពាន់គ្នាម៉ងហា",
+   "ar": 0.439,
+   "val": 0.386,
+   "f0": 216,
+   "src": "seanghay_011803.wav"
+  },
+  {
+   "p": "moods/talk/woman_sad_2.wav",
+   "km": "ហើយបានរូបចឹងៗមកពីណាបានច្រើនមេស?",
+   "ar": 0.519,
+   "val": 0.368,
+   "f0": 254,
+   "src": "seanghay_012175.wav"
+  },
+  {
+   "p": "moods/talk/woman_sad_3.wav",
+   "km": "ប៉ុន្តែក្រែងយើងលូតលាស់អី",
+   "ar": 0.465,
+   "val": 0.446,
+   "f0": 281,
+   "src": "seanghay_006692.wav"
+  },
+  {
+   "p": "moods/talk/woman_sad_4.wav",
+   "km": "បន្ទោសលើវាសនាព្រហ្មលិខិតឬអ្នកណាម្នាក់",
+   "ar": 0.507,
+   "val": 0.427,
+   "f0": 259,
+   "src": "seanghay_003411.wav"
+  }
+ ],
+ "woman_angry": [
+  {
+   "p": "moods/talk/woman_angry_0.wav",
+   "km": "ម៉ិចបានមុខសុទ្ធមុនអញ្ចឹងមុខអញ្ចឹងគ្មាននរណាយកទេ",
+   "ar": 0.615,
+   "val": 0.24,
+   "f0": 287,
+   "src": "seanghay_002942.wav"
+  },
+  {
+   "p": "moods/talk/woman_angry_1.wav",
+   "km": "បើអូនឯងអត់មានចាប៉ីអត់មានអីអញ្ចឹងវាអាចសាប",
+   "ar": 0.635,
+   "val": 0.29,
+   "f0": 184,
+   "src": "seanghay_010117.wav"
+  },
+  {
+   "p": "moods/talk/woman_angry_2.wav",
+   "km": "ខណៈដែលខេត្តមួយនេះកំពុងបង្ហាញពីសក្ដានុពលខ្លាំង",
+   "ar": 0.68,
+   "val": 0.372,
+   "f0": 247,
+   "src": "seanghay_011966.wav"
+  },
+  {
+   "p": "moods/talk/woman_angry_3.wav",
+   "km": "មានពេលមួយហ្នឹងខ្ញុំបើកឡានទៅហើយភ្លៀងខ្លាំង",
+   "ar": 0.692,
+   "val": 0.411,
+   "f0": 269,
+   "src": "seanghay_011546.wav"
+  },
+  {
+   "p": "moods/talk/woman_angry_4.wav",
+   "km": "មានអីដែលអាចទំនាក់ទំនងគាត់បាន",
+   "ar": 0.638,
+   "val": 0.372,
+   "f0": 229,
+   "src": "seanghay_006279.wav"
+  }
+ ],
+ "woman_scared": [
+  {
+   "p": "moods/talk/woman_scared_0.wav",
+   "km": "គឺគាត់ស្រលាញ់កូនគាត់គាំទ្រកូនរហូត",
+   "ar": 0.633,
+   "val": 0.444,
+   "f0": 183,
+   "src": "seanghay_012217.wav"
+  },
+  {
+   "p": "moods/talk/woman_scared_1.wav",
+   "km": "ឡើងមុនតិចតួចក៏ថាអូយអាក្រក់ណាស់",
+   "ar": 0.715,
+   "val": 0.423,
+   "f0": 300,
+   "src": "seanghay_002010.wav"
+  },
+  {
+   "p": "moods/talk/woman_scared_2.wav",
+   "km": "ហើយគាត់ថាមានអីឱ្យគាត់ជួយអត់",
+   "ar": 0.623,
+   "val": 0.477,
+   "f0": 295,
+   "src": "seanghay_000800.wav"
+  },
+  {
+   "p": "moods/talk/woman_scared_3.wav",
+   "km": "ដែលវានឹងអាចជួយដោះស្រាយបញ្ហាបុគ្គលិក",
+   "ar": 0.63,
+   "val": 0.472,
+   "f0": 253,
+   "src": "seanghay_010756.wav"
+  },
+  {
+   "p": "moods/talk/woman_scared_4.wav",
+   "km": "ម៉ាក់ប៉ាគាត់អ្នកលក់ដូងមែន!",
+   "ar": 0.668,
+   "val": 0.518,
+   "f0": 181,
+   "src": "seanghay_012054.wav"
+  }
+ ],
+ "woman_warm": [
+  {
+   "p": "moods/talk/woman_warm_0.wav",
+   "km": "គិតម៉េចដែរបង?ឡយដេស?",
+   "ar": 0.518,
+   "val": 0.596,
+   "f0": 226,
+   "src": "seanghay_008176.wav"
+  },
+  {
+   "p": "moods/talk/woman_warm_1.wav",
+   "km": "តែពេលហ្នឹងកូនរបស់គាត់នៅក្នុងឡានតូចទៀត",
+   "ar": 0.593,
+   "val": 0.554,
+   "f0": 299,
+   "src": "seanghay_003546.wav"
+  },
+  {
+   "p": "moods/talk/woman_warm_2.wav",
+   "km": "អញ្ចឹងគាត់របៀបថាសុខចិត្តឱ្យកូនគាត់នៅក្នុងឡាន",
+   "ar": 0.602,
+   "val": 0.523,
+   "f0": 297,
+   "src": "seanghay_003448.wav"
+  },
+  {
+   "p": "moods/talk/woman_warm_3.wav",
+   "km": "ជាមួយនឹងអ៊ុំៗមីងៗអីចឹងយើងគួរតែ",
+   "ar": 0.598,
+   "val": 0.602,
+   "f0": 214,
+   "src": "seanghay_005467.wav"
+  },
+  {
+   "p": "moods/talk/woman_warm_4.wav",
+   "km": "អត់អីទេប៉ុន្តែចេះហែលទឹកអត់?",
+   "ar": 0.544,
+   "val": 0.626,
+   "f0": 248,
+   "src": "seanghay_010174.wav"
+  }
+ ],
+ "woman_worried": [
+  {
+   "p": "moods/talk/woman_worried_0.wav",
+   "km": "ទោះបីឯងអត់មានលុយក៏ដោយ",
+   "ar": 0.557,
+   "val": 0.485,
+   "f0": 178,
+   "src": "seanghay_003930.wav"
+  },
+  {
+   "p": "moods/talk/woman_worried_1.wav",
+   "km": "ដល់ពេលអញ្ចឹងរឿងហ្នឹងវាទៅវាបែកធ្លាយប៉ុន្មានខែទៅ?",
+   "ar": 0.558,
+   "val": 0.418,
+   "f0": 177,
+   "src": "seanghay_007861.wav"
+  },
+  {
+   "p": "moods/talk/woman_worried_2.wav",
+   "km": "ជួបអីខ្លះតាមផ្លូវជីវិតជីវភាពរស់នៅឡើងចុះយ៉ាងម៉េចខ្លះ",
+   "ar": 0.573,
+   "val": 0.53,
+   "f0": 288,
+   "src": "seanghay_005174.wav"
+  },
+  {
+   "p": "moods/talk/woman_worried_3.wav",
+   "km": "តែតាមពិតទៅវាគ្រាន់តែជារបៀបថាវាជាខាងក្រៅ",
+   "ar": 0.541,
+   "val": 0.453,
+   "f0": 293,
+   "src": "seanghay_002829.wav"
+  },
+  {
+   "p": "moods/talk/woman_worried_4.wav",
+   "km": "ហើយម៉េចនឹងដើរចេញចូលចេញចូល",
+   "ar": 0.534,
+   "val": 0.263,
+   "f0": 251,
+   "src": "seanghay_004866.wav"
+  }
+ ],
+ "woman_happy": [
+  {
+   "p": "moods/talk/woman_happy_0.wav",
+   "km": "ឱ្យខ្លួនឯងសប្បាយចិត្តនឹងខ្លួនឯងសិន",
+   "ar": 0.667,
+   "val": 0.701,
+   "f0": 268,
+   "src": "seanghay_009717.wav"
+  },
+  {
+   "p": "moods/talk/woman_happy_1.wav",
+   "km": "ហើយគាត់យកខ្សែយកអី",
+   "ar": 0.61,
+   "val": 0.681,
+   "f0": 315,
+   "src": "seanghay_006003.wav"
+  },
+  {
+   "p": "moods/talk/woman_happy_2.wav",
+   "km": "ហើយយើងគឺរបៀបនៅក្នុងវិស័យសិល្បៈអញ្ចឹង",
+   "ar": 0.694,
+   "val": 0.67,
+   "f0": 277,
+   "src": "seanghay_005555.wav"
+  },
+  {
+   "p": "moods/talk/woman_happy_3.wav",
+   "km": "កម្មវិធីនេះណាល្អណាស់",
+   "ar": 0.641,
+   "val": 0.688,
+   "f0": 280,
+   "src": "seanghay_014375.wav"
+  },
+  {
+   "p": "moods/talk/woman_happy_4.wav",
+   "km": "បងញុំគិតឃើញហើយហឹម",
+   "ar": 0.628,
+   "val": 0.668,
+   "f0": 177,
+   "src": "seanghay_006271.wav"
+  }
+ ],
+ "woman_shout": [
+  {
+   "p": "moods/talk/woman_shout_0.wav",
+   "km": "តែអារម្មណ៍ពេលហ្នឹងវាប៉ះពាល់ខ្លាំង",
+   "ar": 0.742,
+   "val": 0.422,
+   "f0": 300,
+   "src": "seanghay_010998.wav"
+  },
+  {
+   "p": "moods/talk/woman_shout_1.wav",
+   "km": "អេងដល់ហើយតើបងរ៉ុង!បងរ៉ុង!",
+   "ar": 0.772,
+   "val": 0.397,
+   "f0": 282,
+   "src": "seanghay_001719.wav"
+  },
+  {
+   "p": "moods/talk/woman_shout_2.wav",
+   "km": "ទៅណាក៏ពាក្យហ្នឹងលងខ្ញុំដែរ",
+   "ar": 0.771,
+   "val": 0.501,
+   "f0": 301,
+   "src": "seanghay_012594.wav"
+  },
+  {
+   "p": "moods/talk/woman_shout_3.wav",
+   "km": "អូ!ឯងចូលចិត្តញ៉ាំអាហារដែលធ្លាក់នៅតាមចិញ្ចើមផ្លូវ",
+   "ar": 0.73,
+   "val": 0.566,
+   "f0": 288,
+   "src": "seanghay_005719.wav"
+  },
+  {
+   "p": "moods/talk/woman_shout_4.wav",
+   "km": "តែអ៊ីឯងនិយាយអូយសុទ្ធតែដាក់នេះអង្គុយសិន",
+   "ar": 0.724,
+   "val": 0.499,
+   "f0": 270,
+   "src": "seanghay_005042.wav"
+  }
+ ],
+ "woman_amazed": [
+  {
+   "p": "moods/talk/woman_amazed_0.wav",
+   "km": "វីដេអូនេះគឺយើងអត់ដឹងមែនថានិយាយពីអីទេ",
+   "ar": 0.671,
+   "val": 0.533,
+   "f0": 266,
+   "src": "seanghay_007881.wav"
+  },
+  {
+   "p": "moods/talk/woman_amazed_1.wav",
+   "km": "រហូតបាត់បង់ទំនុកចិត្តមិនអាចសម្រេចគោលដៅបានមែន",
+   "ar": 0.658,
+   "val": 0.553,
+   "f0": 229,
+   "src": "seanghay_004080.wav"
+  },
+  {
+   "p": "moods/talk/woman_amazed_2.wav",
+   "km": "បូករួមទាំងបញ្ហាសកលបញ្ហាអតិផរណា",
+   "ar": 0.623,
+   "val": 0.559,
+   "f0": 221,
+   "src": "seanghay_006226.wav"
+  },
+  {
+   "p": "moods/talk/woman_amazed_3.wav",
+   "km": "ប៉ុន្តែបែរជាបន្តបោះបង់វាចោល",
+   "ar": 0.622,
+   "val": 0.54,
+   "f0": 230,
+   "src": "seanghay_008075.wav"
+  },
+  {
+   "p": "moods/talk/woman_amazed_4.wav",
+   "km": "តែពេលខ្លះវាយើងអត់មែនចង់កាច់តុងទៅអញ្ចឹងទេយល់អត់",
+   "ar": 0.722,
+   "val": 0.515,
+   "f0": 321,
+   "src": "seanghay_001766.wav"
+  }
+ ],
+ "woman_curious": [
+  {
+   "p": "moods/talk/woman_curious_0.wav",
+   "km": "ព្រោះម៉ិញគាត់និយាយទាក់ទងនឹងការបៀតបៀនអីដែរ",
+   "ar": 0.59,
+   "val": 0.523,
+   "f0": 232,
+   "src": "seanghay_005892.wav"
+  },
+  {
+   "p": "moods/talk/woman_curious_1.wav",
+   "km": "ដែលជាខ្លួនយើងអញ្ចឹងយើងកុំប្រៀបធៀបអី",
+   "ar": 0.583,
+   "val": 0.591,
+   "f0": 213,
+   "src": "seanghay_011977.wav"
+  },
+  {
+   "p": "moods/talk/woman_curious_2.wav",
+   "km": "នឹកមែនបានមករកគេហ្នឹង?",
+   "ar": 0.601,
+   "val": 0.57,
+   "f0": 203,
+   "src": "seanghay_009136.wav"
+  },
+  {
+   "p": "moods/talk/woman_curious_3.wav",
+   "km": "វាត្រូវតែមកយើងស្វែងរកអាហ្នឹងណា",
+   "ar": 0.588,
+   "val": 0.531,
+   "f0": 203,
+   "src": "seanghay_008921.wav"
+  },
+  {
+   "p": "moods/talk/woman_curious_4.wav",
+   "km": "ធ្វើម៉េចឱ្យផ្ដោតលើខ្លួនឯងទៅ",
+   "ar": 0.634,
+   "val": 0.516,
+   "f0": 231,
+   "src": "seanghay_013735.wav"
+  }
+ ],
+ "woman_calm": [
+  {
+   "p": "moods/talk/woman_calm_0.wav",
+   "km": "នាំតែពិបាកក្នុងខ្លួនឯងទៅវិញទេ",
+   "ar": 0.522,
+   "val": 0.48,
+   "f0": 280,
+   "src": "seanghay_010437.wav"
+  },
+  {
+   "p": "moods/talk/woman_calm_1.wav",
+   "km": "ក៏ត្រូវបានរងផលប៉ះពាល់ដោយសារតែអតិផរណាមានកើនឡើង",
+   "ar": 0.546,
+   "val": 0.549,
+   "f0": 222,
+   "src": "seanghay_002104.wav"
+  },
+  {
+   "p": "moods/talk/woman_calm_2.wav",
+   "km": "តែកុំបារម្ភខ្ញុំគិតថាអត់យូរទេព្រោះទេសភាពតាមហ្នឹងស្អាត",
+   "ar": 0.512,
+   "val": 0.575,
+   "f0": 248,
+   "src": "seanghay_011528.wav"
+  },
+  {
+   "p": "moods/talk/woman_calm_3.wav",
+   "km": "ចឹងបងឯងញ៉ែគេច្រើនដែរតែអត់បានដែរមែន?",
+   "ar": 0.544,
+   "val": 0.571,
+   "f0": 232,
+   "src": "seanghay_009340.wav"
+  },
+  {
+   "p": "moods/talk/woman_calm_4.wav",
+   "km": "អូនិយាយអីចឹងបងប្រធានសេមហ្នឹង",
+   "ar": 0.477,
+   "val": 0.355,
+   "f0": 320,
+   "src": "seanghay_002125.wav"
+  }
+ ],
+ "man_sad_high": [
+  {
+   "p": "moods/talk/man_sad_high_0.wav",
+   "km": "ពេលដែលដល់ពេលកំណត់គឺខ្ញុំទប់អត់កើតអីអត់កើត",
+   "ar": 0.747,
+   "val": 0.258,
+   "f0": 190,
+   "src": "seanghay_005904.wav"
+  }
+ ],
+ "man_angry_high": [
+  {
+   "p": "moods/talk/man_angry_high_0.wav",
+   "km": "កាម៉ុនរ៉ាត់អត់មានបាត់អីមួយហ្គេមផងហ្នឹង",
+   "ar": 0.781,
+   "val": 0.376,
+   "f0": 212,
+   "src": "seanghay_012116.wav"
+  },
+  {
+   "p": "moods/talk/man_angry_high_1.wav",
+   "km": "ដែលទាក់ទងជាមួយម៉ាក់គាត់វិញម្ដង",
+   "ar": 0.838,
+   "val": 0.418,
+   "f0": 166,
+   "src": "seanghay_010286.wav"
+  }
+ ],
+ "man_amazed_high": [
+  {
+   "p": "moods/talk/man_amazed_high_0.wav",
+   "km": "អានេះប្រធានបទនេះជំនាន់មុនខ្លាំងអ្ហាណា",
+   "ar": 0.902,
+   "val": 0.503,
+   "f0": 201,
+   "src": "seanghay_006598.wav"
+  },
+  {
+   "p": "moods/talk/man_amazed_high_1.wav",
+   "km": "បងបានអ្វីគ្រប់យ៉ាងដែលបងចង់បានគឺបានទាំងអស់",
+   "ar": 0.88,
+   "val": 0.645,
+   "f0": 158,
+   "src": "seanghay_003987.wav"
+  },
+  {
+   "p": "moods/talk/man_amazed_high_2.wav",
+   "km": "ពេលខ្លះគាត់អាចអត់សួរបងប៉ាអាហ្នឹងភ្លេចម៉េចអីម៉េច?",
+   "ar": 0.74,
+   "val": 0.489,
+   "f0": 185,
+   "src": "seanghay_002246.wav"
+  }
+ ],
+ "man_happy_high": [
+  {
+   "p": "moods/talk/man_happy_high_0.wav",
+   "km": "ត្រូវចាំថាបញ្ហាអីក៏អាចដោះស្រាយបានដែរ",
+   "ar": 0.793,
+   "val": 0.684,
+   "f0": 200,
+   "src": "seanghay_012657.wav"
+  },
+  {
+   "p": "moods/talk/man_happy_high_1.wav",
+   "km": "មិញបងសួរលេងផងសួរមែនទែនផង",
+   "ar": 0.771,
+   "val": 0.748,
+   "f0": 129,
+   "src": "seanghay_004878.wav"
+  },
+  {
+   "p": "moods/talk/man_happy_high_2.wav",
+   "km": "ម៉ែខ្ញុំចឹងហាអញចង់តែមួលកឱ្យងាប់ទេ",
+   "ar": 0.846,
+   "val": 0.877,
+   "f0": 195,
+   "src": "seanghay_005761.wav"
+  }
+ ],
+ "man_shout_high": [
+  {
+   "p": "moods/talk/man_shout_high_0.wav",
+   "km": "ល្ហុងមានជ័រណាបើជ័រយកមកបុកនេះកើតដែរអី",
+   "ar": 0.824,
+   "val": 0.641,
+   "f0": 219,
+   "src": "seanghay_003998.wav"
+  },
+  {
+   "p": "moods/talk/man_shout_high_1.wav",
+   "km": "ព្រោះគាត់ប្រដៅចឹងគាត់ចេះតែប្រាប់យើងហើយ",
+   "ar": 0.793,
+   "val": 0.499,
+   "f0": 149,
+   "src": "seanghay_007576.wav"
+  },
+  {
+   "p": "moods/talk/man_shout_high_2.wav",
+   "km": "ចាស!ថ្ងៃហ្នឹងអរគុណច្រើនមែនទែន",
+   "ar": 0.799,
+   "val": 0.656,
+   "f0": 194,
+   "src": "seanghay_011879.wav"
+  }
+ ],
+ "woman_sad_high": [
+  {
+   "p": "moods/talk/woman_sad_high_0.wav",
+   "km": "មកកុំឱ្យខ្ញុំយំម្នាក់ឯងវីឌត្រូវយំដែរ",
+   "ar": 0.911,
+   "val": 0.128,
+   "f0": 312,
+   "src": "seanghay_000673.wav"
+  },
+  {
+   "p": "moods/talk/woman_sad_high_1.wav",
+   "km": "មានអារម្មណ៍ដូចដឹងខ្លួនម៉េចក៏ហ៊ានម្លេះ",
+   "ar": 0.941,
+   "val": 0.188,
+   "f0": 363,
+   "src": "seanghay_004849.wav"
+  },
+  {
+   "p": "moods/talk/woman_sad_high_2.wav",
+   "km": "ដើម្បីស្នេហាខ្លួនឯងអត់ចេះកាហ្វេក៏ទៅដែរ",
+   "ar": 0.881,
+   "val": 0.361,
+   "f0": 278,
+   "src": "seanghay_003858.wav"
+  }
+ ],
+ "woman_angry_high": [
+  {
+   "p": "moods/talk/woman_angry_high_0.wav",
+   "km": "អូយ!អានអត់ទាន់ទៀតឥលូវន៎ៀក!",
+   "ar": 0.91,
+   "val": 0.307,
+   "f0": 462,
+   "src": "seanghay_009019.wav"
+  },
+  {
+   "p": "moods/talk/woman_angry_high_1.wav",
+   "km": "ម៉ាក់កូនឯងខុសហើយអ្នកគ្រូអ្នកបង្រៀននេះ!",
+   "ar": 0.953,
+   "val": 0.428,
+   "f0": 508,
+   "src": "seanghay_002716.wav"
+  },
+  {
+   "p": "moods/talk/woman_angry_high_2.wav",
+   "km": "ហ្នឹងគឺក្បាច់គាត់ហ្មងឃើញតាំងពីដំបូង",
+   "ar": 0.879,
+   "val": 0.333,
+   "f0": 393,
+   "src": "seanghay_007940.wav"
+  }
+ ],
+ "woman_scared_high": [
+  {
+   "p": "moods/talk/woman_scared_high_0.wav",
+   "km": "អូយពួកម៉ាកថ្ងៃហ្នឹងសុខសប្បាយអត់ចាំខ្ញុំនាំទៅញ៉ាំអីជិតហ្នឹង",
+   "ar": 0.87,
+   "val": 0.317,
+   "f0": 317,
+   "src": "seanghay_000476.wav"
+  },
+  {
+   "p": "moods/talk/woman_scared_high_1.wav",
+   "km": "វាយគ្នាទៅនៅប្រកែកគ្នាដល់ណាទៀតដាក់វាខ្លះទៅ",
+   "ar": 0.886,
+   "val": 0.398,
+   "f0": 376,
+   "src": "seanghay_007325.wav"
+  },
+  {
+   "p": "moods/talk/woman_scared_high_2.wav",
+   "km": "អត់ហ៊ានឆ្លុះកញ្ចក់ទេយើងយកខ្លួនឯងមកប្រៀបធៀបជាមួយគេ",
+   "ar": 0.858,
+   "val": 0.312,
+   "f0": 282,
+   "src": "seanghay_010572.wav"
+  }
+ ],
+ "woman_amazed_high": [
+  {
+   "p": "moods/talk/woman_amazed_high_0.wav",
+   "km": "អត់ទេរាំម្នាក់ឯងម៉េចឯងជាស្រីឯងក៏ចេះអៀនដែរ",
+   "ar": 0.83,
+   "val": 0.541,
+   "f0": 370,
+   "src": "seanghay_012288.wav"
+  },
+  {
+   "p": "moods/talk/woman_amazed_high_1.wav",
+   "km": "ធនាគារតេទារហើយគេអត់ជឿថាអត់លុយ",
+   "ar": 0.849,
+   "val": 0.462,
+   "f0": 328,
+   "src": "seanghay_012309.wav"
+  },
+  {
+   "p": "moods/talk/woman_amazed_high_2.wav",
+   "km": "ឥឡូវថ្ងៃនេះអ្នកគ្រូនឹងបង្រៀនពាក្យថានំបញ្ចុក",
+   "ar": 0.829,
+   "val": 0.486,
+   "f0": 324,
+   "src": "seanghay_002045.wav"
+  }
+ ],
+ "woman_happy_high": [
+  {
+   "p": "moods/talk/woman_happy_high_0.wav",
+   "km": "ក្បាច់រាំរបៀបហ្នឹងគេហៅអីគេទៅ",
+   "ar": 0.915,
+   "val": 0.754,
+   "f0": 392,
+   "src": "seanghay_006019.wav"
+  },
+  {
+   "p": "moods/talk/woman_happy_high_1.wav",
+   "km": "អត់ទេគេល្បីធ្វើរូបដូចកាំបិតអញ្ចេះ",
+   "ar": 0.863,
+   "val": 0.67,
+   "f0": 230,
+   "src": "seanghay_001376.wav"
+  },
+  {
+   "p": "moods/talk/woman_happy_high_2.wav",
+   "km": "ទីបីមួយទៀតគឺនៅពេលធ្វើអីដែលប៉ាម៉ាក់ឃើញហើយសប្បាយចិត្ត",
+   "ar": 0.772,
+   "val": 0.703,
+   "f0": 262,
+   "src": "seanghay_014448.wav"
+  }
+ ],
+ "woman_shout_high": [
+  {
+   "p": "moods/talk/woman_shout_high_0.wav",
+   "km": "និយាយទៅប្អូនអត់គិតរកស៊ីអីខ្លួនឯងប្អូនគឺពឹងខាងស្រីតែម្ដង",
+   "ar": 0.963,
+   "val": 0.603,
+   "f0": 346,
+   "src": "seanghay_009068.wav"
+  },
+  {
+   "p": "moods/talk/woman_shout_high_1.wav",
+   "km": "តុងទីនគាត់ចេះលេងតែអ្នកដែលបង់គឺខ្ញុំចាស",
+   "ar": 0.812,
+   "val": 0.482,
+   "f0": 329,
+   "src": "seanghay_005288.wav"
+  },
+  {
+   "p": "moods/talk/woman_shout_high_2.wav",
+   "km": "ម្នាងឯងមើលដែលស្គាល់សង្កសីដែលអ្ហា៎",
+   "ar": 0.836,
+   "val": 0.469,
+   "f0": 253,
+   "src": "seanghay_005634.wav"
+  }
+ ]
+}

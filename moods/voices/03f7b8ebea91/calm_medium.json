@@ -1,0 +1,17 @@
+{
+ "src": [
+  "moods/raw/woman_calm_medium_0.wav",
+  "moods/raw/woman_calm_medium_1.wav"
+ ],
+ "clips": [
+  {
+   "p": "moods/voices/03f7b8ebea91/calm_medium_0.wav",
+   "km": "ថ្ងៃនេះមេឃល្អណាស់។ យើងដើរទៅផ្សារជាមួយគ្នា ហើយត្រឡប់មកវិញ។"
+  },
+  {
+   "p": "moods/voices/03f7b8ebea91/calm_medium_1.wav",
+   "km": "ថ្ងៃនេះមេឃល្អណាស់។ យើងដើរទៅផ្សារជាមួយគ្នា ហើយត្រឡប់មកវិញ។"
+  }
+ ],
+ "semi": -1
+}
