@@ -1,0 +1,401 @@
+{
+ "happy": {
+  "feelings": [
+   "happy"
+  ],
+  "when": "good news, joy",
+  "clips": [
+   {
+    "id": "2w",
+    "p": "Emotion_examples/female/happy/2w.wav",
+    "km": "ពិតមែនហ៎? ល្អណាស់! ខ្ញុំសប្បាយចិត្តណាស់! ហាហា!",
+    "english": "Really? That's great! I'm so happy! Haha!",
+    "hz": 377,
+    "ar": 0.766
+   },
+   {
+    "id": "2z",
+    "p": "Emotion_examples/female/happy/2z.wav",
+    "km": "ពិតមែនហ៎? ល្អណាស់! ខ្ញុំសប្បាយចិត្តណាស់! ហាហា!",
+    "english": "Really? That's great! I'm so happy! Haha!",
+    "hz": 311,
+    "ar": 0.779
+   }
+  ]
+ },
+ "shy_laugh": {
+  "feelings": [
+   "shy"
+  ],
+  "when": "laughs shyly, teased, embarrassed",
+  "clips": [
+   {
+    "id": "3c",
+    "p": "Emotion_examples/female/shy_laugh/3c.wav",
+    "km": "បងនេះ... កំប្លែងណាស់! ",
+    "english": "You... you're so funny! (small laugh)",
+    "hz": 321,
+    "ar": 0.571
+   },
+   {
+    "id": "3d",
+    "p": "Emotion_examples/female/shy_laugh/3d.wav",
+    "km": "បងនេះ... កំប្លែងណាស់! ",
+    "english": "You... you're so funny! (small laugh)",
+    "hz": 314,
+    "ar": 0.598
+   }
+  ]
+ },
+ "laughing_at_people": {
+  "feelings": [
+   "mocking"
+  ],
+  "when": "laughs at somebody, mocks",
+  "clips": [
+   {
+    "id": "3p",
+    "p": "Emotion_examples/female/laughing_at_people/3p.wav",
+    "km": "មើលមុខឯងទៅ! កំប្លែងណាស់! ហាហាហា!",
+    "english": "Look at your face! So funny! Hahaha!",
+    "hz": 326,
+    "ar": 0.783
+   }
+  ]
+ },
+ "loving": {
+  "feelings": [
+   "warm",
+   "love"
+  ],
+  "when": "tender, tells somebody they love them",
+  "clips": [
+   {
+    "id": "4b",
+    "p": "Emotion_examples/female/loving/4b.wav",
+    "km": "បង... អូនស្រឡាញ់បងណា... នៅជាមួយអូនណា។",
+    "english": "I love you... stay with me.",
+    "hz": 239,
+    "ar": 0.685
+   },
+   {
+    "id": "4a",
+    "p": "Emotion_examples/female/loving/4a.wav",
+    "km": "បង... អូនស្រឡាញ់បងណា... នៅជាមួយអូនណា។",
+    "english": "I love you... stay with me.",
+    "hz": 247,
+    "ar": 0.484
+   }
+  ]
+ },
+ "sad": {
+  "feelings": [
+   "sad"
+  ],
+  "when": "loss, missing somebody",
+  "clips": [
+   {
+    "id": "5a",
+    "p": "Emotion_examples/female/sad/5a.wav",
+    "km": "អូន... អូននឹកគាត់ណាស់... គាត់មិនមកវិញទេ។",
+    "english": "I... I miss them so much... they're not coming back.",
+    "hz": 267,
+    "ar": 0.284
+   },
+   {
+    "id": "6h",
+    "p": "Emotion_examples/female/sad/6h.wav",
+    "km": "ហេតុអី... ហេតុអីបងចោលអូន? អូនធ្វើអីខុស?",
+    "english": "Why... why did you leave me? What did I do wrong?",
+    "hz": 317,
+    "ar": 0.342
+   },
+   {
+    "id": "6j",
+    "p": "Emotion_examples/female/sad/6j.wav",
+    "km": "ហេតុអី... ហេតុអីបងចោលអូន? អូនធ្វើអីខុស?",
+    "english": "Why... why did you leave me? What did I do wrong?",
+    "hz": 292,
+    "ar": 0.408
+   },
+   {
+    "id": "6c",
+    "p": "Emotion_examples/female/sad/6c.wav",
+    "km": "ហេតុអី... ហេតុអីបងចោលអូន?",
+    "english": "Why... why did you leave me?",
+    "hz": 265,
+    "ar": 0.396
+   },
+   {
+    "id": "6d",
+    "p": "Emotion_examples/female/sad/6d.wav",
+    "km": "ហេតុអី... ហេតុអីបងចោលអូន?",
+    "english": "Why... why did you leave me?",
+    "hz": 286,
+    "ar": 0.466
+   }
+  ]
+ },
+ "annoyed_in_love": {
+  "feelings": [
+   "playful"
+  ],
+  "when": "complains but likes the person",
+  "clips": [
+   {
+    "id": "7h",
+    "p": "Emotion_examples/female/annoyed_in_love/7h.wav",
+    "km": "អូយ! គាត់រំខានណាស់! ធុញណាស់ហើយ!",
+    "english": "Ugh! He's SO annoying! I'm sick of it!",
+    "hz": 334,
+    "ar": 0.649
+   }
+  ]
+ },
+ "sad_annoyed": {
+  "feelings": [
+   "annoyed"
+  ],
+  "when": "fed up and hurt, not shouting",
+  "clips": [
+   {
+    "id": "7p",
+    "p": "Emotion_examples/female/sad_annoyed/7p.wav",
+    "km": "ឈប់ទៅ! រំខានណាស់! ខ្ញុំធុញនឹងឯងណាស់!",
+    "english": "Stop it! So annoying! I'm sick of you!",
+    "hz": 311,
+    "ar": 0.565
+   },
+   {
+    "id": "7n",
+    "p": "Emotion_examples/female/sad_annoyed/7n.wav",
+    "km": "ឈប់ទៅ! រំខានណាស់! ខ្ញុំធុញនឹងឯងណាស់!",
+    "english": "Stop it! So annoying! I'm sick of you!",
+    "hz": 348,
+    "ar": 0.568
+   }
+  ]
+ },
+ "annoyed_and_angry": {
+  "feelings": [
+   "angry"
+  ],
+  "when": "shouts at an annoying person",
+  "clips": [
+   {
+    "id": "7m",
+    "p": "Emotion_examples/female/annoyed_and_angry/7m.wav",
+    "km": "ឯងរំខានណាស់! ឈប់ទៅ! ចេញឲ្យឆ្ងាយពីខ្ញុំ!",
+    "english": "You're so annoying! Stop it! Get away from me!",
+    "hz": 365,
+    "ar": 0.807
+   }
+  ]
+ },
+ "mad_and_crying": {
+  "feelings": [
+   "shout"
+  ],
+  "when": "betrayed, yells through tears; act it really mad",
+  "clips": [
+   {
+    "id": "8e",
+    "p": "Emotion_examples/female/mad_and_crying/8e.wav",
+    "km": "ចេញទៅ! ចេញទៅឲ្យឆ្ងាយ! អូនមិនចង់ឃើញមុខបងទេ!",
+    "english": "Get out! Get far away! I don't want to see your face!",
+    "hz": 313,
+    "ar": 0.658
+   },
+   {
+    "id": "8n",
+    "p": "Emotion_examples/female/mad_and_crying/8n.wav",
+    "km": "ចេញទៅ! ខ្ញុំស្អប់ឯង! ខ្ញុំស្អប់ឯងណាស់!",
+    "english": "Get out! I hate you! I hate you so much!",
+    "hz": 380,
+    "ar": 0.716
+   },
+   {
+    "id": "8r",
+    "p": "Emotion_examples/female/mad_and_crying/8r.wav",
+    "km": "ចេញទៅ! ខ្ញុំស្អប់ឯង! ខ្ញុំស្អប់ឯងណាស់!",
+    "english": "Get out! I hate you! I hate you so much!",
+    "hz": 352,
+    "ar": 0.563
+   }
+  ]
+ },
+ "scared": {
+  "feelings": [
+   "scared"
+  ],
+  "when": "calls for help",
+  "clips": [
+   {
+    "id": "9s",
+    "p": "Emotion_examples/female/scared/9s.wav",
+    "km": "កុំចូលមក! ជួយផង! ជួយខ្ញុំផង!",
+    "english": "Don't come in! Help! Help me!",
+    "hz": 396,
+    "ar": 0.714
+   },
+   {
+    "id": "9u",
+    "p": "Emotion_examples/female/scared/9u.wav",
+    "km": "កុំចូលមក! ជួយផង! ជួយខ្ញុំផង!",
+    "english": "Don't come in! Help! Help me!",
+    "hz": 361,
+    "ar": 0.615
+   }
+  ]
+ },
+ "scared_for_her_life": {
+  "feelings": [
+   "terrified"
+  ],
+  "when": "somebody wants to kill them; 9z is the best",
+  "clips": [
+   {
+    "id": "9z",
+    "p": "Emotion_examples/female/scared_for_her_life/9z.wav",
+    "km": "កុំ... កុំចូលមក! ជួយផង! ជួយខ្ញុំផង!",
+    "english": "Don't... don't come in! Help! Help me!",
+    "hz": 388,
+    "ar": 0.604
+   },
+   {
+    "id": "9k",
+    "p": "Emotion_examples/female/scared_for_her_life/9k.wav",
+    "km": "កុំ... កុំចូលមក! ជួយផង! ជួយខ្ញុំផង!",
+    "english": "Don't... don't come in! Help! Help me!",
+    "hz": 384,
+    "ar": 0.611
+   }
+  ]
+ },
+ "shocked": {
+  "feelings": [
+   "amazed"
+  ],
+  "when": "cannot believe it",
+  "clips": [
+   {
+    "id": "10d",
+    "p": "Emotion_examples/female/shocked/10d.wav",
+    "km": "ហា! ម៉េចអ៊ីចឹង? មិនគួរឲ្យជឿសោះ!",
+    "english": "What! How can that be? I can't believe it!",
+    "hz": 362,
+    "ar": 0.565
+   }
+  ]
+ },
+ "worried": {
+  "feelings": [
+   "worried",
+   "curious"
+  ],
+  "when": "waits, nervous",
+  "clips": [
+   {
+    "id": "11a",
+    "p": "Emotion_examples/female/worried/11a.wav",
+    "km": "ម៉េចនៅមិនទាន់មកទៀត... ម៉ោងប៉ុន្មានហើយហ្នឹង?",
+    "english": "Why aren't they back yet... what time is it?",
+    "hz": 331,
+    "ar": 0.623
+   }
+  ]
+ },
+ "begging_SPECIAL": {
+  "feelings": [
+   "begging"
+  ],
+  "when": "begs somebody to stay; 12d is the user's favourite of all",
+  "clips": [
+   {
+    "id": "12d",
+    "p": "Emotion_examples/female/begging_SPECIAL/12d.wav",
+    "km": "សូមអង្វរបង... កុំទៅណា... កុំទុកអូនចោល!",
+    "english": "I'm begging you... don't go... don't leave me!",
+    "hz": 309,
+    "ar": 0.329
+   },
+   {
+    "id": "12j",
+    "p": "Emotion_examples/female/begging_SPECIAL/12j.wav",
+    "km": "កុំទៅណាបង! អូនសុំអង្វរ... នៅជាមួយអូនណា!",
+    "english": "Don't go! I'm begging you... stay with me!",
+    "hz": 296,
+    "ar": 0.304
+   }
+  ]
+ },
+ "quiet_hiding": {
+  "feelings": [
+   "quiet"
+  ],
+  "when": "hides, speaks low",
+  "clips": [
+   {
+    "id": "13d",
+    "p": "Emotion_examples/female/quiet_hiding/13d.wav",
+    "km": "ស្ងាត់ៗ... គេឮឥឡូវហើយ។",
+    "english": "Quiet... they'll hear us.",
+    "hz": 264,
+    "ar": 0.401
+   }
+  ]
+ },
+ "whispering": {
+  "feelings": [
+   "whisper"
+  ],
+  "when": "whispers, must not be heard",
+  "clips": [
+   {
+    "id": "13k",
+    "p": "Emotion_examples/female/whispering/13k.wav",
+    "km": "ស្ងាត់... កុំមាត់... គេមកហើយ... កុំចេញទៅណា...",
+    "english": "Quiet... don't make a sound... they're coming... don't go out...",
+    "hz": 304,
+    "ar": 0.281
+   }
+  ]
+ },
+ "tired": {
+  "feelings": [
+   "tired"
+  ],
+  "when": "exhausted, sleepy",
+  "clips": [
+   {
+    "id": "14a",
+    "p": "Emotion_examples/female/tired/14a.wav",
+    "km": "អូយ... ហត់ណាស់... ចង់គេងហើយ។",
+    "english": "Oh... I'm so tired... I want to sleep.",
+    "hz": 235,
+    "ar": 0.302
+   }
+  ]
+ },
+ "normal_talk": {
+  "when": "everyday talk",
+  "clips": [
+   {
+    "id": "29",
+    "p": "Emotion_examples/female/normal_talk/29.wav",
+    "text": "បងញ៉ាំបាយហើយឬនៅ? ថ្ងៃនេះខ្ញុំធ្វើម្ហូបឆ្ងាញ់ណាស់។",
+    "english": "Have you eaten yet? I made really good food today.",
+    "hz": 300,
+    "energy": 0.47
+   },
+   {
+    "id": "30",
+    "p": "Emotion_examples/female/normal_talk/30.wav",
+    "text": "បងញ៉ាំបាយហើយឬនៅ? ថ្ងៃនេះខ្ញុំធ្វើម្ហូបឆ្ងាញ់ណាស់។",
+    "english": "Have you eaten yet? I made really good food today.",
+    "hz": 303,
+    "energy": 0.46
+   }
+  ]
+ }
+}

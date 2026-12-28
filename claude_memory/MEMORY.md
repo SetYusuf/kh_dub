@@ -1,0 +1,15 @@
+- [Dub preferences](dub-user-preferences.md) — speed target, emotion first, 20-minute sample rule, plain answers
+- [Install only on drive E](install-only-on-drive-e.md) — nothing on C; folder E:\khmer_dub_files, log every install in INSTALLED.md
+- [Progress 2026-12-23](dub-progress-2026-12-23.md) — where work stopped, what is untested, next steps
+- [Acting test 2026-12-24](acting-test-2026-12-24.md) — why version 3 was flat, three ways compared, user must choose by ear
+- [Locked voices](locked-voices-2026-12-24.md) — final voices and emotion examples (woman, man, uncle, grandpa, kid), men copy only men, what was rejected
+- [Potato video verdict 2026-12-25](potato-video-verdict-2026-12-25.md) — dropped; voice must fit the character, never lower men, whole sentences, 30 s sample first
+- [Movie scene verdict 2026-12-25](movie-scene-verdict-2026-12-25.md) — timing from the voice track not subtitles, calling_out for shouts, leftover Chinese, casting of the Liao Zhai movie
+- [Original sounds rule 2026-12-25](original-sounds-rule-2026-12-25.md) — laughs, cries, screams and background crowds keep the original audio; crowd main scenes get mixed volumes; maid robot cause
+- [Anime voices 2026-12-25](anime-voices-2026-12-25.md) — elder = voice 15, never 13 or 4 for angry men, clear screams, women sharp but natural
+- [Speed findings 2026-12-26](speed-findings-2026-12-26.md) — why a minute took 40 minutes, what was fixed, what is useless, drive E is a slow SSD
+- [Laptop drives 2026-12-26](laptop-drives-2026-12-26.md) — laptop freezes because drive E stalls; drive C needs repair; pagefile is on E
+- [Anime voice folder 2026-12-26](anime-voice-folder-2026-12-26.md) — folder only for Chinese anime, role by file name, voice from the mouth, drop results in the chat
+- [Wind Guardians parts 2026-12-26](wind-guardians-parts-2026-12-26.md) — user liked part 1; part 2 done; part 3 starts at 1239.5 s, same voices
+- [Main woman voice 2026-12-27](main-woman-voice-2026-12-27.md) — main woman = female_main, never the deep quiet voice; user liked the 41-minute part otherwise
+- [Beyond Time's Gaze ep 1](beyond-times-gaze-ep01-2026-12-27.md) — whole episode done, cast for episode 2, slow inner voices need longer Khmer

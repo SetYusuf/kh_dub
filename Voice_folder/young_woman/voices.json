@@ -1,0 +1,131 @@
+{
+ "12d": {
+  "file": "Voice_folder/young_woman/12d MAIN GIRL.wav",
+  "original": "locked_voices/young_woman/12d_beg.wav",
+  "text": "សូមអង្វរបង... កុំទៅណា... កុំទុកអូនចោល!",
+  "role": "main",
+  "louder": true,
+  "hz": 309,
+  "loudness": -16.7,
+  "up20": true,
+  "locked": "main girl, 2026-12-24 23:30: 'the woman voice is perfect'",
+  "line_gain_db": 1.6
+ },
+ "6h": {
+  "file": "Voice_folder/young_woman/6h main sample 2.wav",
+  "original": "locked_voices/young_woman/6h_cry.wav",
+  "text": "ហេតុអី... ហេតុអីបងចោលអូន? អូនធ្វើអីខុស?",
+  "role": "main",
+  "louder": false,
+  "hz": 317,
+  "loudness": -20.0
+ },
+ "13k": {
+  "file": "Voice_folder/young_woman/13k main sample 3.wav",
+  "original": "locked_voices/young_woman/13k_whisper.wav",
+  "text": "ស្ងាត់... កុំមាត់... គេមកហើយ... កុំចេញទៅណា...",
+  "role": "main",
+  "louder": true,
+  "hz": 304,
+  "loudness": -18.2
+ },
+ "5a": {
+  "file": "Voice_folder/young_woman/5a Sad.wav",
+  "original": "locked_voices/young_woman/5a_sad.wav",
+  "text": "អូន... អូននឹកគាត់ណាស់... គាត់មិនមកវិញទេ។",
+  "role": "",
+  "louder": false,
+  "hz": 267,
+  "loudness": -20.0
+ },
+ "2w": {
+  "file": "Voice_folder/young_woman/2w Happy.wav",
+  "original": "locked_voices/young_woman/2w_happy.wav",
+  "text": "ពិតមែនហ៎? ល្អណាស់! ខ្ញុំសប្បាយចិត្តណាស់! ហាហា!",
+  "role": "",
+  "louder": false,
+  "hz": 377,
+  "loudness": -20.0
+ },
+ "2z": {
+  "file": "Voice_folder/young_woman/2z Happy.wav",
+  "original": "locked_voices/young_woman/2z_happy.wav",
+  "text": "ពិតមែនហ៎? ល្អណាស់! ខ្ញុំសប្បាយចិត្តណាស់! ហាហា!",
+  "role": "",
+  "louder": false,
+  "hz": 311,
+  "loudness": -20.9
+ },
+ "3c": {
+  "file": "Voice_folder/young_woman/3c Shy laugh.wav",
+  "original": "locked_voices/young_woman/3c_laugh.wav",
+  "text": "បងនេះ... កំប្លែងណាស់! ",
+  "role": "",
+  "louder": false,
+  "hz": 321,
+  "loudness": -20.4
+ },
+ "3d": {
+  "file": "Voice_folder/young_woman/3d Shy laugh.wav",
+  "original": "locked_voices/young_woman/3d_laugh.wav",
+  "text": "បងនេះ... កំប្លែងណាស់! ",
+  "role": "",
+  "louder": false,
+  "hz": 314,
+  "loudness": -20.4
+ },
+ "4a": {
+  "file": "Voice_folder/young_woman/4a Loving.wav",
+  "original": "locked_voices/young_woman/4a_love.wav",
+  "text": "បង... អូនស្រឡាញ់បងណា... នៅជាមួយអូនណា។",
+  "role": "",
+  "louder": false,
+  "hz": 247,
+  "loudness": -20.0
+ },
+ "4b": {
+  "file": "Voice_folder/young_woman/4b Loving.wav",
+  "original": "locked_voices/young_woman/4b_love.wav",
+  "text": "បង... អូនស្រឡាញ់បងណា... នៅជាមួយអូនណា។",
+  "role": "",
+  "louder": false,
+  "hz": 239,
+  "loudness": -20.0
+ },
+ "6j": {
+  "file": "Voice_folder/young_woman/6j Sad emotion.wav",
+  "original": "locked_voices/young_woman/6j_cry.wav",
+  "text": "ហេតុអី... ហេតុអីបងចោលអូន? អូនធ្វើអីខុស?",
+  "role": "",
+  "louder": false,
+  "hz": 292,
+  "loudness": -20.0
+ },
+ "7m": {
+  "file": "Voice_folder/young_woman/7m Annoyed and angry.wav",
+  "original": "locked_voices/young_woman/7m_angry.wav",
+  "text": "ឯងរំខានណាស់! ឈប់ទៅ! ចេញឲ្យឆ្ងាយពីខ្ញុំ!",
+  "role": "",
+  "louder": false,
+  "hz": 365,
+  "loudness": -20.0
+ },
+ "9u": {
+  "file": "Voice_folder/young_woman/9u Voice only.wav",
+  "original": "locked_voices/young_woman/9u_scared.wav",
+  "text": "កុំចូលមក! ជួយផង! ជួយខ្ញុំផង!",
+  "role": "",
+  "louder": false,
+  "hz": 361,
+  "loudness": -20.0
+ },
+ "14b": {
+  "file": "Voice_folder/young_woman/14b Tired.wav",
+  "original": "locked_voices/young_woman/14b_tired.wav",
+  "text": "អូយ... ហត់ណាស់... ចង់គេងហើយ។",
+  "role": "",
+  "louder": false,
+  "hz": 220,
+  "loudness": -20.0
+ }
+}

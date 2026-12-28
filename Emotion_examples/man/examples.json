@@ -1,0 +1,287 @@
+{
+ "normal_talk": {
+  "when": "relaxed everyday talk with a friend, normal volume",
+  "clips": [
+   {
+    "id": "41b",
+    "p": "Emotion_examples/man/normal_talk/41b.wav",
+    "raw": "work_tests/male/t/man_chat_s4.wav",
+    "text": "ម៉េចហើយបងប្រុស? ស្អែកទំនេរអត់? ទៅញ៉ាំកាហ្វេគ្នា។",
+    "english": "How's it going, brother? Free tomorrow? Let's get coffee.",
+    "hz": 125,
+    "energy": 0.47,
+    "clean": 15.2,
+    "said": 3.8
+   }
+  ]
+ },
+ "happy": {
+  "when": "very happy, proud, hearty voice",
+  "clips": [
+   {
+    "id": "42b",
+    "p": "Emotion_examples/man/happy/42b.wav",
+    "raw": "work_tests/male/t/man_happy_s2.wav",
+    "text": "ពិតមែនហ៎? អស្ចារ្យណាស់! ខ្ញុំធ្វើបានហើយ!",
+    "english": "Really? Amazing! I did it!",
+    "hz": 156,
+    "energy": 0.55,
+    "clean": 14.7,
+    "said": 2.3
+   }
+  ]
+ },
+ "laughing": {
+  "when": "laughing out loud with his friends, deep hearty laugh",
+  "clips": [
+   {
+    "id": "43a",
+    "p": "Emotion_examples/man/laughing/43a.wav",
+    "raw": "work_tests/male/t/man_laugh_s5.wav",
+    "text": "ហាហាហា! ឯងឆ្កួតមែនទែន! មើលវាទៅ!",
+    "english": "Hahaha! You're really crazy! Look at him!",
+    "hz": 191,
+    "energy": 0.77,
+    "clean": 13.5,
+    "said": 3.4
+   }
+  ]
+ },
+ "loving": {
+  "when": "tender but manly, low warm voice, sincere",
+  "clips": [
+   {
+    "id": "44a",
+    "p": "Emotion_examples/man/loving/44a.wav",
+    "raw": "work_tests/male/t/man_love_s2.wav",
+    "text": "អូន... បងស្រឡាញ់អូន... បងនឹងការពារអូនជានិច្ច។",
+    "english": "I love you... I'll always protect you.",
+    "hz": 128,
+    "energy": 0.44,
+    "clean": 15.8,
+    "said": 3.3
+   },
+   {
+    "id": "44b",
+    "p": "Emotion_examples/man/loving/44b.wav",
+    "raw": "work_tests/male/t/man_love_s4.wav",
+    "text": "អូន... បងស្រឡាញ់អូន... បងនឹងការពារអូនជានិច្ច។",
+    "english": "I love you... I'll always protect you.",
+    "hz": 137,
+    "energy": 0.39,
+    "clean": 17.6,
+    "said": 3.1
+   }
+  ]
+ },
+ "sad": {
+  "when": "heartbroken, holding back tears, low heavy voice",
+  "clips": [
+   {
+    "id": "45a",
+    "p": "Emotion_examples/man/sad/45a.wav",
+    "raw": "work_tests/male/t/man_sad_s0.wav",
+    "text": "ខ្ញុំ... ខ្ញុំមិនបានជួយគាត់ទេ... វាជាកំហុសរបស់ខ្ញុំ។",
+    "english": "I... I couldn't save him... it's my fault.",
+    "hz": 129,
+    "energy": 0.42,
+    "clean": 16.8,
+    "said": 3.8
+   },
+   {
+    "id": "45b",
+    "p": "Emotion_examples/man/sad/45b.wav",
+    "raw": "work_tests/male/t/man_sad_s1.wav",
+    "text": "ខ្ញុំ... ខ្ញុំមិនបានជួយគាត់ទេ... វាជាកំហុសរបស់ខ្ញុំ។",
+    "english": "I... I couldn't save him... it's my fault.",
+    "hz": 133,
+    "energy": 0.48,
+    "clean": 15.9,
+    "said": 4.8
+   }
+  ]
+ },
+ "annoyed": {
+  "when": "annoyed, gruff, losing patience",
+  "clips": [
+   {
+    "id": "46b",
+    "p": "Emotion_examples/man/annoyed/46b.wav",
+    "raw": "work_tests/male/t/man_annoyed_s0.wav",
+    "text": "ឈប់និយាយទៅ! ខ្ញុំធុញស្តាប់ណាស់ហើយ!",
+    "english": "Stop talking! I'm sick of hearing it!",
+    "hz": 140,
+    "energy": 0.68,
+    "clean": 12.6,
+    "said": 1.9
+   }
+  ]
+ },
+ "angry_shouting": {
+  "when": "furious, roaring at somebody from the chest",
+  "clips": [
+   {
+    "id": "47b",
+    "p": "Emotion_examples/man/angry_shouting/47b.wav",
+    "raw": "work_tests/male/t/man_angry_s5.wav",
+    "text": "អាឆ្កែ! ឯងហ៊ានប៉ះនាងហ៎? អញសម្លាប់ឯង!",
+    "english": "You dog! You dare touch her? I'll kill you!",
+    "hz": 161,
+    "energy": 0.74,
+    "clean": 10.7,
+    "said": 2.7
+   }
+  ]
+ },
+ "scared_for_his_life": {
+  "when": "terrified, somebody wants to kill him, shouting for help, breathless",
+  "clips": [
+   {
+    "id": "48a",
+    "p": "Emotion_examples/man/scared_for_his_life/48a.wav",
+    "raw": "work_tests/male/t/man_scared_s4.wav",
+    "text": "កុំបាញ់! កុំបាញ់! សូមទុកជីវិតឲ្យខ្ញុំផង!",
+    "english": "Don't shoot! Don't shoot! Please spare my life!",
+    "hz": 155,
+    "energy": 0.63,
+    "clean": 17.0,
+    "said": 3.7
+   },
+   {
+    "id": "48b",
+    "p": "Emotion_examples/man/scared_for_his_life/48b.wav",
+    "raw": "work_tests/male/t/man_scared_s2.wav",
+    "text": "កុំបាញ់! កុំបាញ់! សូមទុកជីវិតឲ្យខ្ញុំផង!",
+    "english": "Don't shoot! Don't shoot! Please spare my life!",
+    "hz": 155,
+    "energy": 0.73,
+    "clean": 14.1,
+    "said": 2.9
+   }
+  ]
+ },
+ "shocked": {
+  "when": "shocked, cannot believe it",
+  "clips": [
+   {
+    "id": "49a",
+    "p": "Emotion_examples/man/shocked/49a.wav",
+    "raw": "work_tests/male/t/man_shocked_s1.wav",
+    "text": "ស្អីគេ? មិនអាចទៅរួចទេ! គាត់ស្លាប់ហើយហ៎?",
+    "english": "What? That's impossible! He's dead?",
+    "hz": 133,
+    "energy": 0.65,
+    "clean": 10.7,
+    "said": 3.6
+   },
+   {
+    "id": "49b",
+    "p": "Emotion_examples/man/shocked/49b.wav",
+    "raw": "work_tests/male/t/man_shocked_s2.wav",
+    "text": "ស្អីគេ? មិនអាចទៅរួចទេ! គាត់ស្លាប់ហើយហ៎?",
+    "english": "What? That's impossible! He's dead?",
+    "hz": 141,
+    "energy": 0.63,
+    "clean": 9.9,
+    "said": 3.1
+   }
+  ]
+ },
+ "worried": {
+  "when": "worried, tense, low voice",
+  "clips": [
+   {
+    "id": "50a",
+    "p": "Emotion_examples/man/worried/50a.wav",
+    "raw": "work_tests/male/t/man_worried_s5.wav",
+    "text": "ម៉ោងប៉ុន្មានហើយ? ម៉េចនាងនៅមិនទាន់មកទៀត?",
+    "english": "What time is it? Why isn't she here yet?",
+    "hz": 153,
+    "energy": 0.58,
+    "clean": 15.0,
+    "said": 2.7
+   },
+   {
+    "id": "50b",
+    "p": "Emotion_examples/man/worried/50b.wav",
+    "raw": "work_tests/male/t/man_worried_s0.wav",
+    "text": "ម៉ោងប៉ុន្មានហើយ? ម៉េចនាងនៅមិនទាន់មកទៀត?",
+    "english": "What time is it? Why isn't she here yet?",
+    "hz": 118,
+    "energy": 0.51,
+    "clean": 13.9,
+    "said": 2.2
+   }
+  ]
+ },
+ "begging": {
+  "when": "begging her to stay, a man losing the woman he loves, voice breaking",
+  "clips": [
+   {
+    "id": "51a",
+    "p": "Emotion_examples/man/begging/51a.wav",
+    "raw": "work_tests/male/t/man_beg_s5.wav",
+    "text": "កុំទៅ... បងសុំអង្វរអូន... ឲ្យឱកាសបងម្តងទៀត!",
+    "english": "Don't go... I'm begging you... give me one more chance!",
+    "hz": 111,
+    "energy": 0.56,
+    "clean": 16.3,
+    "said": 3.8
+   },
+   {
+    "id": "51b",
+    "p": "Emotion_examples/man/begging/51b.wav",
+    "raw": "work_tests/male/t/man_beg_s0.wav",
+    "text": "កុំទៅ... បងសុំអង្វរអូន... ឲ្យឱកាសបងម្តងទៀត!",
+    "english": "Don't go... I'm begging you... give me one more chance!",
+    "hz": 157,
+    "energy": 0.6,
+    "clean": 17.9,
+    "said": 3.6
+   }
+  ]
+ },
+ "whispering": {
+  "when": "speaking very low and quiet, hiding from danger",
+  "clips": [
+   {
+    "id": "52a",
+    "p": "Emotion_examples/man/whispering/52a.wav",
+    "raw": "work_tests/male/t/man_whisper_s4.wav",
+    "text": "ស្ងាត់... កុំមាត់... ពួកវានៅខាងក្រៅ។",
+    "english": "Quiet... don't make a sound... they're outside.",
+    "hz": 123,
+    "energy": 0.3,
+    "clean": 16.7,
+    "said": 2.5
+   },
+   {
+    "id": "52b",
+    "p": "Emotion_examples/man/whispering/52b.wav",
+    "raw": "work_tests/male/t/man_whisper_s1.wav",
+    "text": "ស្ងាត់... កុំមាត់... ពួកវានៅខាងក្រៅ។",
+    "english": "Quiet... don't make a sound... they're outside.",
+    "hz": 118,
+    "energy": 0.4,
+    "clean": 14.6,
+    "said": 2.2
+   }
+  ]
+ },
+ "tired": {
+  "when": "exhausted after work, slow and heavy",
+  "clips": [
+   {
+    "id": "53b",
+    "p": "Emotion_examples/man/tired/53b.wav",
+    "raw": "work_tests/male/t/man_tired_s3.wav",
+    "text": "ហត់ណាស់ថ្ងៃនេះ... ខ្ញុំចង់គេងហើយ។",
+    "english": "So tired today... I want to sleep.",
+    "hz": 140,
+    "energy": 0.36,
+    "clean": 17.1,
+    "said": 2.7
+   }
+  ]
+ }
+}

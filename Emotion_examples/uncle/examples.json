@@ -1,0 +1,130 @@
+{
+ "normal_talk": {
+  "when": "relaxed everyday talk with a friend, normal volume",
+  "clips": [
+   {
+    "id": "61",
+    "p": "Emotion_examples/uncle/normal_talk/61.wav",
+    "raw": "work_tests/male/t/uncle_chat_s3.wav",
+    "text": "ក្មួយមកពីណា? អង្គុយសិនមក ញ៉ាំទឹកសិន។",
+    "english": "Where are you from, kid? Sit down, have some water.",
+    "hz": 114,
+    "energy": 0.52,
+    "clean": 12.1,
+    "said": 3.0
+   }
+  ]
+ },
+ "laughing": {
+  "when": "laughing out loud with his friends, deep hearty laugh",
+  "clips": [
+   {
+    "id": "62",
+    "p": "Emotion_examples/uncle/laughing/62.wav",
+    "raw": "work_tests/male/t/uncle_laugh_s4.wav",
+    "text": "ហាហាហា! ក្មេងៗឥឡូវនេះ ពូចាញ់ហើយ!",
+    "english": "Hahaha! Kids these days, I give up!",
+    "hz": 131,
+    "energy": 0.82,
+    "clean": 8.2,
+    "said": 3.2
+   }
+  ]
+ },
+ "sad": {
+  "when": "heartbroken, holding back tears, low heavy voice",
+  "clips": [
+   {
+    "id": "63",
+    "p": "Emotion_examples/uncle/sad/63.wav",
+    "raw": "work_tests/male/t/uncle_sad_s0.wav",
+    "text": "ពូ... ពូបាត់បង់អ្វីៗទាំងអស់ហើយ...",
+    "english": "I... I've lost everything...",
+    "hz": 93,
+    "energy": 0.35,
+    "clean": 11.2,
+    "said": 3.5
+   }
+  ]
+ },
+ "angry_shouting": {
+  "when": "furious, roaring at somebody from the chest",
+  "clips": [
+   {
+    "id": "64",
+    "p": "Emotion_examples/uncle/angry_shouting/64.wav",
+    "raw": "work_tests/male/t/uncle_angry_s4.wav",
+    "text": "ចេញពីផ្ទះអញភ្លាម! កុំឲ្យអញឃើញមុខឯងទៀត!",
+    "english": "Get out of my house now! Don't let me see your face again!",
+    "hz": 190,
+    "energy": 0.94,
+    "clean": 10.9,
+    "said": 3.1
+   }
+  ]
+ },
+ "scared_for_his_life": {
+  "when": "terrified, somebody wants to kill him, shouting for help, breathless",
+  "clips": [
+   {
+    "id": "65",
+    "p": "Emotion_examples/uncle/scared_for_his_life/65.wav",
+    "raw": "work_tests/male/t/uncle_scared_s5.wav",
+    "text": "រត់! រត់ទៅ! វាមកហើយ! ជួយផង!",
+    "english": "Run! Run! It's coming! Help!",
+    "hz": 132,
+    "energy": 0.61,
+    "clean": 7.3,
+    "said": 3.0
+   }
+  ]
+ },
+ "shocked": {
+  "when": "shocked, cannot believe it",
+  "clips": [
+   {
+    "id": "66",
+    "p": "Emotion_examples/uncle/shocked/66.wav",
+    "raw": "work_tests/male/t/uncle_shocked_s5.wav",
+    "text": "ម៉េចអ៊ីចឹង? អ្នកណាធ្វើ? មិនគួរឲ្យជឿសោះ!",
+    "english": "How can this be? Who did it? Unbelievable!",
+    "hz": 122,
+    "energy": 0.78,
+    "clean": 11.5,
+    "said": 3.4
+   }
+  ]
+ },
+ "worried": {
+  "when": "worried, tense, low voice",
+  "clips": [
+   {
+    "id": "67",
+    "p": "Emotion_examples/uncle/worried/67.wav",
+    "raw": "work_tests/male/t/uncle_worried_s2.wav",
+    "text": "ក្មួយប្រយ័ត្នណា... ផ្លូវនេះគ្រោះថ្នាក់ណាស់។",
+    "english": "Be careful, kid... this road is very dangerous.",
+    "hz": 123,
+    "energy": 0.64,
+    "clean": 8.9,
+    "said": 3.4
+   }
+  ]
+ },
+ "tired": {
+  "when": "exhausted after work, slow and heavy",
+  "clips": [
+   {
+    "id": "68",
+    "p": "Emotion_examples/uncle/tired/68.wav",
+    "raw": "work_tests/male/t/uncle_tired_s0.wav",
+    "text": "ពូចាស់ហើយ... ធ្វើការលែងរួចហើយ។",
+    "english": "I'm old now... I can't work anymore.",
+    "hz": 107,
+    "energy": 0.33,
+    "clean": 14.3,
+    "said": 3.3
+   }
+  ]
+ }
+}

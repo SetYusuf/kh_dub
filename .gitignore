@@ -23,3 +23,12 @@ __pycache__/
 *.pyc
 *.log
 # Not here on purpose: films, finished videos, voice recordings, AI models, installed programs
+# Added 2026-12-28, only because this repository is private: the voices, the feelings and Claude's notes. Never make it public again with these inside
+!/Voice_folder/
+!/voice_for_chinese_anime/
+!/Emotion_examples/
+!/anime_voice_clips/
+!/locked_voices/
+!/moods/
+!/claude_memory/
+desktop.ini

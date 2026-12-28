@@ -1,0 +1,116 @@
+{
+ "sad": {
+  "when": "missing his mother, about to cry",
+  "clips": [
+   {
+    "id": "81a",
+    "p": "Emotion_examples/kid/sad/81a.wav",
+    "raw": "work_tests/male/t/kid8_sad_s5.wav",
+    "text": "ម៉ាក់... កូននឹកម៉ាក់ណាស់... ម៉ាក់នៅឯណា?",
+    "english": "Mom... I miss you so much... where are you?",
+    "hz": 287,
+    "energy": 0.57,
+    "clean": 19.4,
+    "said": 3.9
+   },
+   {
+    "id": "81b",
+    "p": "Emotion_examples/kid/sad/81b.wav",
+    "raw": "work_tests/male/t/kid8_sad_s0.wav",
+    "text": "ម៉ាក់... កូននឹកម៉ាក់ណាស់... ម៉ាក់នៅឯណា?",
+    "english": "Mom... I miss you so much... where are you?",
+    "hz": 334,
+    "energy": 0.52,
+    "clean": 21.2,
+    "said": 2.9
+   },
+   {
+    "id": "84",
+    "p": "Emotion_examples/kid/sad/84.wav",
+    "raw": "work_tests/male/t/kid7_sad_s0.wav",
+    "text": "ម៉ាក់... កូននឹកម៉ាក់ណាស់... ម៉ាក់នៅឯណា?",
+    "english": "Mom... I miss you so much... where are you?",
+    "hz": 340,
+    "energy": 0.51,
+    "clean": 21.0,
+    "said": 3.6
+   }
+  ]
+ },
+ "scared_for_his_life": {
+  "when": "terrified, calling his mother for help",
+  "clips": [
+   {
+    "id": "82a",
+    "p": "Emotion_examples/kid/scared_for_his_life/82a.wav",
+    "raw": "work_tests/male/t/kid8_scared_s5.wav",
+    "text": "ម៉ាក់! ជួយកូនផង! កូនខ្លាចណាស់!",
+    "english": "Mom! Help me! I'm so scared!",
+    "hz": 416,
+    "energy": 0.76,
+    "clean": 19.1,
+    "said": 2.2
+   },
+   {
+    "id": "82b",
+    "p": "Emotion_examples/kid/scared_for_his_life/82b.wav",
+    "raw": "work_tests/male/t/kid8_scared_s3.wav",
+    "text": "ម៉ាក់! ជួយកូនផង! កូនខ្លាចណាស់!",
+    "english": "Mom! Help me! I'm so scared!",
+    "hz": 368,
+    "energy": 0.66,
+    "clean": 19.3,
+    "said": 2.8
+   },
+   {
+    "id": "85",
+    "p": "Emotion_examples/kid/scared_for_his_life/85.wav",
+    "raw": "work_tests/male/t/kid7_scared_s7.wav",
+    "text": "ម៉ាក់! ជួយកូនផង! កូនខ្លាចណាស់!",
+    "english": "Mom! Help me! I'm so scared!",
+    "hz": 378,
+    "energy": 0.65,
+    "clean": 21.2,
+    "said": 2.0
+   }
+  ]
+ },
+ "happy": {
+  "when": "overjoyed, jumping up and down",
+  "clips": [
+   {
+    "id": "83a",
+    "p": "Emotion_examples/kid/happy/83a.wav",
+    "raw": "work_tests/male/t/kid8_happy_s1.wav",
+    "text": "យេ! ប៉ាមកហើយ! កូនសប្បាយណាស់!",
+    "english": "Yay! Dad's here! I'm so happy!",
+    "hz": 335,
+    "energy": 0.8,
+    "clean": 15.9,
+    "said": 3.0
+   },
+   {
+    "id": "83b",
+    "p": "Emotion_examples/kid/happy/83b.wav",
+    "raw": "work_tests/male/t/kid8_happy_s4.wav",
+    "text": "យេ! ប៉ាមកហើយ! កូនសប្បាយណាស់!",
+    "english": "Yay! Dad's here! I'm so happy!",
+    "hz": 424,
+    "energy": 0.86,
+    "clean": 16.6,
+    "said": 3.0
+   },
+   {
+    "id": "86",
+    "p": "Emotion_examples/kid/happy/86.wav",
+    "raw": "work_tests/male/t/kid7_happy_s5.wav",
+    "text": "យេ! ប៉ាមកហើយ! កូនសប្បាយណាស់!",
+    "english": "Yay! Dad's here! I'm so happy!",
+    "hz": 336,
+    "energy": 0.85,
+    "clean": 15.9,
+    "said": 2.8
+   }
+  ]
+ }
+}

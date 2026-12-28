@@ -1,0 +1,130 @@
+{
+ "normal_talk": {
+  "when": "relaxed everyday talk with a friend, normal volume",
+  "clips": [
+   {
+    "id": "71",
+    "p": "Emotion_examples/grandpa/normal_talk/71.wav",
+    "raw": "work_tests/male/t/grandpa_chat_s0.wav",
+    "text": "ចៅអើយ... មកនេះមក តានឹងប្រាប់រឿងមួយ។",
+    "english": "Grandchild... come here, grandpa will tell you a story.",
+    "hz": 101,
+    "energy": 0.53,
+    "clean": 13.3,
+    "said": 4.1
+   }
+  ]
+ },
+ "laughing": {
+  "when": "laughing out loud with his friends, deep hearty laugh",
+  "clips": [
+   {
+    "id": "72",
+    "p": "Emotion_examples/grandpa/laughing/72.wav",
+    "raw": "work_tests/male/t/grandpa_laugh_s3.wav",
+    "text": "ហាហា... ចៅតានេះ ឆ្លាតមែន!",
+    "english": "Haha... this grandchild of mine is so smart!",
+    "hz": 167,
+    "energy": 0.84,
+    "clean": 6.7,
+    "said": 3.9
+   }
+  ]
+ },
+ "sad": {
+  "when": "heartbroken, holding back tears, low heavy voice",
+  "clips": [
+   {
+    "id": "73",
+    "p": "Emotion_examples/grandpa/sad/73.wav",
+    "raw": "work_tests/male/t/grandpa_sad_s0.wav",
+    "text": "តានឹកយាយណាស់... គាត់ទៅចោលតាយូរហើយ។",
+    "english": "I miss grandma so much... she left me long ago.",
+    "hz": 94,
+    "energy": 0.44,
+    "clean": 9.5,
+    "said": 4.7
+   }
+  ]
+ },
+ "angry_shouting": {
+  "when": "furious, roaring at somebody from the chest",
+  "clips": [
+   {
+    "id": "74",
+    "p": "Emotion_examples/grandpa/angry_shouting/74.wav",
+    "raw": "work_tests/male/g74/v15_14.wav",
+    "text": "ក្មេងឥតពូជ! ហ៊ានតមាត់នឹងតាហ៎?",
+    "english": "Rude child! You dare talk back to me?",
+    "hz": 141,
+    "energy": 0.84,
+    "clean": 10.8,
+    "said": 3.0
+   }
+  ]
+ },
+ "scared_for_his_life": {
+  "when": "terrified, somebody wants to kill him, shouting for help, breathless",
+  "clips": [
+   {
+    "id": "75",
+    "p": "Emotion_examples/grandpa/scared_for_his_life/75.wav",
+    "raw": "work_tests/male/t/grandpa_scared_s2.wav",
+    "text": "ចៅ! រត់ទៅ! កុំខ្វល់ពីតា!",
+    "english": "Grandchild! Run! Don't worry about me!",
+    "hz": 166,
+    "energy": 0.71,
+    "clean": 9.2,
+    "said": 3.7
+   }
+  ]
+ },
+ "shocked": {
+  "when": "shocked, cannot believe it",
+  "clips": [
+   {
+    "id": "76",
+    "p": "Emotion_examples/grandpa/shocked/76.wav",
+    "raw": "work_tests/male/t/grandpa_shocked_s0.wav",
+    "text": "ហា! ចៅនៅរស់ទេហ៎? តាមិនជឿភ្នែកទេ!",
+    "english": "What! You're alive? I can't believe my eyes!",
+    "hz": 131,
+    "energy": 0.81,
+    "clean": 7.5,
+    "said": 3.4
+   }
+  ]
+ },
+ "worried": {
+  "when": "worried, tense, low voice",
+  "clips": [
+   {
+    "id": "77",
+    "p": "Emotion_examples/grandpa/worried/77.wav",
+    "raw": "work_tests/male/t/grandpa_worried_s4.wav",
+    "text": "យប់ហើយ... ចៅទៅណានៅមិនទាន់មកវិញ?",
+    "english": "It's night... where did the child go?",
+    "hz": 127,
+    "energy": 0.54,
+    "clean": 15.9,
+    "said": 3.2
+   }
+  ]
+ },
+ "tired": {
+  "when": "exhausted after work, slow and heavy",
+  "clips": [
+   {
+    "id": "78",
+    "p": "Emotion_examples/grandpa/tired/78.wav",
+    "raw": "work_tests/male/t/grandpa_tired_s5.wav",
+    "text": "តាហត់ហើយ... តាសុំសម្រាកសិន។",
+    "english": "Grandpa is tired... let me rest a while.",
+    "hz": 96,
+    "energy": 0.38,
+    "clean": 8.8,
+    "said": 3.4
+   }
+  ]
+ }
+}
